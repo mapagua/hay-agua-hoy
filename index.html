@@ -4,10 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self' https://avisos.aguahay.workers.dev; img-src 'self' data:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
-<title>¿Hay agua hoy? Lanzarote</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self' https://avisos.aguahay.workers.dev; img-src 'self' data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>¿Hay agua hoy? Cortes de agua en Lanzarote y La Graciosa</title>
 <meta name="description" content="Cortes de agua programados en Lanzarote y La Graciosa, pueblo a pueblo, según el calendario oficial.">
 <meta name="theme-color" content="#f2f2f7">
+<link rel="canonical" href="https://hayaguahoy.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://hayaguahoy.com/">
+<meta property="og:title" content="¿Hay agua hoy? Lanzarote y La Graciosa">
+<meta property="og:description" content="Elige tu pueblo y mira si hoy hay corte de agua programado y cuándo es el próximo.">
+<meta property="og:image" content="https://hayaguahoy.com/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-mobile-web-app-title" content="Hay agua">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -73,7 +84,8 @@ button, select { font: inherit; color: inherit; }
 .atajos .ancho::-webkit-scrollbar { display: none; }
 .atajos a { flex: none; text-decoration: none; color: var(--puerta); font-weight: 600; font-size: 1rem; padding: 8px 10px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 10px; }
 .atajos a:hover { background: var(--tinte-suave); }
-.letra { margin-left: auto; display: flex; align-items: center; gap: 2px; flex: none; padding: 2px; background: #e6e6eb; border-radius: 10px; }
+.lado { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.letra { display: flex; align-items: center; gap: 2px; flex: none; padding: 2px; background: #e6e6eb; border-radius: 10px; }
 .letra span { font-size: 0.8rem; margin: 0 6px 0 4px; color: var(--ceniza); }
 .letra button { min-width: 40px; min-height: 40px; border: 0; background: transparent; color: var(--picon); border-radius: 8px; cursor: pointer; line-height: 1; }
 .letra button[aria-pressed="true"] { background: var(--papel); box-shadow: 0 1px 3px rgba(0,0,0,.14); }
@@ -82,7 +94,8 @@ button, select { font: inherit; color: inherit; }
 .aviso-datos { background: var(--aviso-suave); border-radius: 12px; padding: 12px 14px; margin-top: 14px; }
 .aviso-datos strong { display: block; }
 
-main { display: flex; flex-direction: column; gap: 48px; padding-top: 24px; padding-bottom: 48px; }
+main { display: flex; flex-direction: column; gap: 48px; }
+main.ancho { padding-top: 26px; padding-bottom: 48px; }
 section { scroll-margin-top: 64px; }
 section:focus { outline: none; }
 section > h2 { font-size: clamp(1.7rem, 5.5vw, 2.1rem); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 12px; }
@@ -113,8 +126,28 @@ select { padding: 12px 12px; border: 1px solid #c7c7cc; border-radius: 12px; bac
 .avisar h3 { font-size: 1.1rem; }
 .botones { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
 .paso2-titulo { font-weight: 700; }
-.estado-envio { min-height: 1.5em; font-weight: 600; }
+.estado-envio { font-weight: 600; }
+.estado-envio:empty { display: none; }
 .etiqueta-prueba { display: inline-block; background: var(--picon); color: #fff; font-size: 0.78rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; vertical-align: middle; }
+
+/* Botones de la respuesta y tarjeta para instalar */
+.respuesta .acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.tarjeta-app { padding: 16px 18px; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 4px 14px; align-items: center; max-width: 760px; }
+.tarjeta-app img { width: 56px; height: 56px; display: block; }
+.tarjeta-app h2 { font-size: 1.2rem; line-height: 1.25; }
+.tarjeta-app .pasos-app { grid-column: 1 / -1; margin-top: 8px; }
+.pasos-app .boton { background: var(--puerta); color: #fff; margin-bottom: 6px; }
+.pasos-app details { border-top: 1px solid var(--linea); }
+.pasos-app summary, .plegable > summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; gap: 10px; list-style: none; }
+.pasos-app summary { font-weight: 600; color: var(--puerta); }
+.pasos-app summary::-webkit-details-marker, .plegable > summary::-webkit-details-marker { display: none; }
+.pasos-app summary::after, .plegable > summary::after { content: ""; width: 9px; height: 9px; margin: -4px 4px 0 auto; border: solid var(--puerta); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); flex: none; }
+.pasos-app details[open] > summary::after, .plegable[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.pasos-app ol { margin: 0 0 12px; padding-left: 24px; display: flex; flex-direction: column; gap: 4px; }
+.plegable { background: var(--papel); border-radius: var(--radio); box-shadow: var(--sombra); padding: 4px 18px; }
+.plegable > summary h2 { font-size: 1.2rem; }
+.plegable > ul { padding-bottom: 14px; }
+main > .metodo + .metodo { margin-top: -34px; }
 
 /* Mapa */
 .mapa-marco { background: var(--papel); border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden; display: flex; flex-direction: column; }
@@ -122,7 +155,7 @@ select { padding: 12px 12px; border: 1px solid #c7c7cc; border-radius: 12px; bac
 .mapa-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
 .segmento { display: inline-flex; padding: 2px; background: #e6e6eb; border-radius: 10px; gap: 2px; }
 .segmento button { border: 0; background: transparent; padding: 8px 16px; min-height: 40px; cursor: pointer; font-size: 1rem; font-weight: 600; border-radius: 8px; }
-.segmento button[aria-checked="true"] { background: var(--papel); box-shadow: 0 1px 3px rgba(0,0,0,.14); }
+.segmento button[aria-pressed="true"] { background: var(--papel); box-shadow: 0 1px 3px rgba(0,0,0,.14); }
 .capas { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .capas label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-weight: 500; }
 .capas input { width: 22px; height: 22px; accent-color: var(--puerta); }
@@ -136,12 +169,12 @@ select { padding: 12px 12px; border: 1px solid #c7c7cc; border-radius: 12px; bac
 .mapa-lienzo .mar { fill: var(--mar); }
 .mapa-lienzo .isla { fill: var(--isla); stroke: var(--costa); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .mapa-lienzo .textos text { font-family: var(--titular); font-weight: 600; fill: var(--picon); paint-order: stroke; stroke: var(--isla); stroke-width: 3.5px; stroke-linejoin: round; }
-.mapa-botones { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 8px; }
+.mapa-botones { position: absolute; top: 10px; left: 10px; display: flex; flex-direction: column; gap: 8px; }
 .mapa-botones button { width: 44px; height: 44px; border: 0; background: rgba(255,255,255,.94); color: var(--picon); border-radius: 12px; cursor: pointer; font-size: 1.35rem; font-weight: 600; line-height: 1; box-shadow: 0 1px 3px rgba(0,0,0,.18), 0 0 0 0.5px rgba(0,0,0,.08); display: grid; place-items: center; }
 .mapa-botones button svg { width: 22px; height: 22px; }
-.mapa-pista { position: absolute; left: 10px; bottom: 10px; right: 66px; font-size: 0.85rem; color: var(--ceniza); pointer-events: none; }
+.mapa-pista { position: absolute; left: 10px; bottom: 10px; right: 10px; font-size: 0.85rem; color: var(--ceniza); pointer-events: none; }
 .mapa-pista span { background: rgba(255,255,255,.94); padding: 3px 8px; border-radius: 8px; box-decoration-break: clone; -webkit-box-decoration-break: clone; line-height: 1.75; }
-.ficha { position: absolute; left: 10px; right: 66px; bottom: 10px; max-width: 420px; background: var(--papel); border-radius: var(--radio); padding: 14px 16px; box-shadow: 0 6px 24px rgba(0,0,0,.18); display: flex; flex-direction: column; gap: 4px; max-height: 70%; overflow-y: auto; }
+.ficha { position: absolute; left: 10px; right: 10px; bottom: 10px; max-width: 420px; background: var(--papel); border-radius: var(--radio); padding: 14px 16px; box-shadow: 0 6px 24px rgba(0,0,0,.18); display: flex; flex-direction: column; gap: 4px; max-height: 70%; overflow-y: auto; }
 .ficha h3 { font-size: 1.1rem; }
 .ficha.corte h3 { color: var(--corte); }
 .ficha .acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
@@ -157,6 +190,9 @@ select { padding: 12px 12px; border: 1px solid #c7c7cc; border-radius: 12px; bac
 .mapa-marco.abierto .leyenda { max-height: 22vh; overflow-y: auto; }
 @media (max-width: 600px) {
   .mapa-cabecera { padding: 8px; gap: 6px; }
+  .lado { width: 100%; }
+  .atajos a { padding: 8px; }
+  .botones .boton:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .capas { gap: 0 14px; font-size: 0.92rem; }
   .capas label { gap: 6px; }
   .ficha { max-height: 58%; font-size: 0.95rem; }
@@ -279,7 +315,15 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
       <h1>¿Hay <span class="azul">agua</span> hoy?</h1>
       <p class="lugar">Lanzarote y La Graciosa</p>
     </div>
+    <div class="lado">
     <p class="fecha" id="fecha-hoy"></p>
+    <div class="letra" role="group" aria-label="Tamaño de la letra">
+      <span aria-hidden="true">Letra</span>
+      <button type="button" data-letra="1" aria-label="Letra normal">A</button>
+      <button type="button" data-letra="2" aria-label="Letra grande">A</button>
+      <button type="button" data-letra="3" aria-label="Letra muy grande">A</button>
+    </div>
+    </div>
   </div>
 </header>
 <p class="ancho independiente">Página independiente, sin relación con el servicio de aguas. Los cortes programados salen de su <a id="enlace-fuente-arriba" rel="noopener noreferrer">calendario oficial</a>.</p>
@@ -292,15 +336,10 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
     <a href="#s-mes">El mes</a>
     <a href="#s-isla">La isla</a>
     <a href="#s-contacto">Contacto</a>
-    <div class="letra" role="group" aria-label="Tamaño de la letra">
-      <span aria-hidden="true">Letra</span>
-      <button type="button" data-letra="1" aria-label="Letra normal">A</button>
-      <button type="button" data-letra="2" aria-label="Letra grande">A</button>
-      <button type="button" data-letra="3" aria-label="Letra muy grande">A</button>
-    </div>
   </div>
 </nav>
 
+<noscript><p class="ancho">Para ver los cortes hace falta tener activado JavaScript en el navegador. También puedes consultar el <a href="https://aguasdelanzaroteylagraciosa.com/suspensiones-programadas-del-suministro/" rel="noopener noreferrer">calendario oficial</a>.</p></noscript>
 <div class="ancho" id="avisos-datos" aria-live="polite"></div>
 
 <main class="ancho">
@@ -310,9 +349,8 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
       <label for="pueblo">¿Qué pueblo quieres consultar?</label>
       <select id="pueblo"><option value="">Elige un pueblo</option></select>
     </div>
-    <p class="mudo pequeno nota-privada">Sin registro y sin cookies. Elegir un pueblo no envía nada a ningún sitio: se guarda solo en este aparato para la próxima vez. <a href="#s-privacidad">Privacidad</a></p>
+    <p class="mudo pequeno nota-privada">Sin registro y sin cookies. Tu pueblo se guarda solo en este aparato. <a href="#s-privacidad">Privacidad</a></p>
     <div id="respuesta" aria-live="polite"></div>
-    <p class="mudo pequeno" style="margin-top:10px;max-width:65ch">¿Te has quedado sin luz? Los cortes de electricidad los publica la distribuidora en su <a href="https://www.edistribucion.com/en/averias.html" rel="noopener noreferrer">mapa de averías</a>.</p>
     <div id="avisar" class="avisar" hidden>
       <h3 id="pregunta-aviso"></h3>
       <div class="botones" id="paso1">
@@ -333,6 +371,16 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
       <p class="mudo pequeno">¿Avisas por un familiar o un vecino? Elige su pueblo arriba y responde por él.</p>
       <p class="mudo pequeno">No guardamos quién avisa: solo el pueblo, la respuesta y la hora aproximada.</p>
     </div>
+    <p class="mudo pequeno" style="margin-top:20px;max-width:65ch">¿Te has quedado sin luz? Los cortes de electricidad los publica la distribuidora en su <a href="https://www.edistribucion.com/es/averias.html" rel="noopener noreferrer">mapa de averías</a>.</p>
+  </section>
+
+  <section class="tarjeta tarjeta-app" id="s-app" aria-labelledby="t-app" hidden>
+    <img src="icono.svg" alt="" width="56" height="56">
+    <div>
+      <h2 id="t-app">Llévala en el móvil como una app</h2>
+      <p class="mudo pequeno">Con su icono en la pantalla de inicio. No ocupa casi nada y guarda el último calendario por si te quedas sin cobertura.</p>
+    </div>
+    <div class="pasos-app" id="pasos-app"></div>
   </section>
 
   <section id="s-mapa" tabindex="-1" aria-labelledby="t-mapa">
@@ -340,12 +388,12 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
     <div class="mapa-marco" id="mapa-marco">
       <div class="mapa-cabecera">
         <div class="mapa-fila modo-capas">
-          <div class="segmento" role="radiogroup" aria-label="Qué enseña el mapa">
-            <button type="button" role="radio" data-modo="dia" aria-checked="true">Un día</button>
-            <button type="button" role="radio" data-modo="mes" aria-checked="false">Todo el mes</button>
+          <div class="segmento" role="group" aria-label="Qué enseña el mapa">
+            <button type="button" data-modo="dia" aria-pressed="true">Un día</button>
+            <button type="button" data-modo="mes" aria-pressed="false">Todo el mes</button>
           </div>
           <div class="capas">
-            <label><input type="checkbox" id="capa-cortes" checked> Cortes programados</label>
+            <label><input type="checkbox" id="capa-cortes" checked> Cortes</label>
             <label id="capa-avisos-l"><input type="checkbox" id="capa-avisos" checked> Avisos de vecinos</label>
           </div>
         </div>
@@ -390,6 +438,7 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
     <div class="cifras" id="cifras"></div>
     <h3 class="subtitulo" id="t-barras"></h3>
     <ul class="barras" id="barras" aria-labelledby="t-barras"></ul>
+    <button type="button" class="enlace" id="barras-mas" hidden></button>
     <p class="mudo" id="fuera-cal" style="margin-top:16px;max-width:75ch"></p>
     <h3 class="subtitulo" id="t-meses"></h3>
     <ul class="barras" id="meses" aria-labelledby="t-meses"></ul>
@@ -406,13 +455,13 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
   </section>
 
   <section class="metodo" aria-labelledby="t-metodo">
-    <h2 id="t-metodo">Cómo funciona</h2>
-    <ul id="metodo"></ul>
+    <details class="plegable"><summary><h2 id="t-metodo">Cómo funciona</h2></summary>
+    <ul id="metodo"></ul></details>
   </section>
 
   <section class="metodo" id="s-privacidad" tabindex="-1" aria-labelledby="t-privacidad">
-    <h2 id="t-privacidad">Privacidad</h2>
-    <ul id="privacidad"></ul>
+    <details class="plegable"><summary><h2 id="t-privacidad">Privacidad</h2></summary>
+    <ul id="privacidad"></ul></details>
   </section>
 </main>
 
@@ -479,6 +528,13 @@ const plural = (n, uno, varios) => `${nf.format(n)} ${n === 1 ? uno : varios}`;
 const cmp = new Intl.Collator("es").compare;
 const mayus = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const pocoMovimiento = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fHora = new Intl.DateTimeFormat("es-ES", { hour: "numeric", minute: "2-digit", timeZone: "Atlantic/Canary" });
+const diasHasta = (iso) => Math.round((aFecha(iso) - aFecha(E.hoy)) / 86400e3);
+const dentroDeDias = (iso) => { const n = diasHasta(iso); return n === 1 ? "mañana" : n === 2 ? "pasado mañana" : `dentro de ${n} días`; };
+const juntar = (lista) => lista.length < 2 ? lista.join("") : lista.slice(0, -1).join(", ") + " y " + lista[lista.length - 1];
+const esIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const enRedSocial = () => /Instagram|FBAN|FBAV|FB_IAB/.test(navigator.userAgent); // navegador interno de Instagram o Facebook
+const instalada = () => navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
 const tactil = () => window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
 function recordar(clave, valor) { try { if (valor === undefined) return localStorage.getItem(clave); localStorage.setItem(clave, valor); } catch (e) { return null; } }
 // Las versiones anteriores guardaban un número al azar del móvil. Ya no hace falta: se borra.
@@ -487,13 +543,17 @@ try { localStorage.removeItem("movil"); } catch (e) { /* nada */ }
 /* ---------- Estado ---------- */
 const E = {
   hoy: hoyISO(), dia: null, semana: null, pueblo: "", cal: null, costa: null,
-  locs: [], porId: new Map(), porFecha: new Map(), porPueblo: new Map(), avisos: null,
+  locs: [], porId: new Map(), porFecha: new Map(), porPueblo: new Map(), avisos: null, meses: new Set(), barrasTodas: false,
   mapa: { modo: "dia", cortes: true, avisos: true, abierto: false, sel: null, marcas: [] },
   paso2: null
 };
 E.dia = E.hoy; E.semana = lunesDe(E.hoy);
 const avisosActivos = () => Boolean(CONFIG.api) || CONFIG.prueba;
 const cortesDe = (id, fecha) => (E.porFecha.get(fecha) || []).filter((c) => c.localidad === id);
+// El calendario oficial sale mes a mes. Si un mes no está cargado, no se puede decir que no haya cortes.
+const hayCalendario = (fecha) => E.meses.has(fecha.slice(0, 7));
+const mesDe = (fecha) => fMes.format(aFecha(fecha));
+const umbral = () => Math.max(1, Number(E.avisos && E.avisos.umbral) || 1);
 const nombre = (id) => (E.porId.get(id) || { nombre: id }).nombre;
 const horasDe = (lista) => lista.reduce((t, c) => t + duracion(c), 0);
 
@@ -512,11 +572,12 @@ function prepararDatos(cal, catalogo) {
     E.porPueblo.get(c.localidad).push(c);
   }
   for (const l of E.porPueblo.values()) l.sort((a, b) => (a.fecha + a.inicio).localeCompare(b.fecha + b.inicio));
+  E.meses = new Set(validos.map((c) => c.fecha.slice(0, 7)));
   E.cal = { ...cal, cortes: validos };
 }
 
 /* ---------- Avisos de vecinos ---------- */
-const simulada = { ahora: {}, dias: [], umbral: 3, ventana_horas: 6, desde: null };
+const simulada = { ahora: {}, dias: [], umbral: 1, ventana_horas: 6, desde: null };
 const prueba = { mio: {}, ejemplos: false };
 const EJEMPLOS = { "maguez": { sin: 12, poca: 2, con: 0 }, "tias-pueblo": { sin: 9, poca: 1, con: 0 }, "guatiza": { sin: 5, poca: 0, con: 1 }, "tao": { sin: 4, poca: 5, con: 0 }, "macher": { sin: 1, poca: 6, con: 0 }, "playa-honda": { sin: 2, poca: 0, con: 0 }, "haria": { sin: 1, poca: 0, con: 0 } };
 function recalcularPrueba() {
@@ -531,7 +592,7 @@ async function cargarAvisos(forzar) {
   if (CONFIG.prueba) { recalcularPrueba(); E.avisos = simulada; return; }
   if (!CONFIG.api) return;
   try {
-    const r = await fetch(CONFIG.api.replace(/\/+$/, "") + "/estado", { cache: forzar ? "reload" : "default" });
+    const r = await fetch(CONFIG.api.replace(/\/+$/, "") + "/estado", { cache: forzar ? "reload" : "default", signal: window.AbortSignal && AbortSignal.timeout ? AbortSignal.timeout(10e3) : undefined });
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
     if (d && typeof d.ahora === "object" && Array.isArray(d.dias)) E.avisos = d;
@@ -542,17 +603,19 @@ function avisoDe(id) {
   if (!a) return null;
   const sin = Number(a.sin) || 0, poca = Number(a.poca) || 0, con = Number(a.con) || 0;
   if (sin + poca === 0) return null;
-  const contrastado = sin + poca >= (E.avisos.umbral || 3) && sin + poca > con;
-  return { sin, poca, con, contrastado, fuera: cortesDe(id, E.hoy).length === 0 };
+  const bastan = sin + poca >= umbral(), resuelto = con >= sin + poca;
+  const fuera = hayCalendario(E.hoy) && cortesDe(id, E.hoy).length === 0;
+  const clase = resuelto ? "otros vecinos dicen que sí hay agua" : !bastan ? "sin contrastar" : !hayCalendario(E.hoy) ? "" : fuera ? "fuera del calendario" : "coincide con el corte programado";
+  return { sin, poca, con, contrastado: bastan && !resuelto, resuelto, fuera, clase };
 }
 function textoAviso(av) {
   const partes = [];
   if (av.sin) partes.push(plural(av.sin, "aviso de «sin agua»", "avisos de «sin agua»"));
-  if (av.poca) partes.push(plural(av.poca, "de «poca presión»", "de «poca presión»"));
-  return partes.join(", ");
+  if (av.poca) partes.push(av.sin ? `${nf.format(av.poca)} de «poca presión»` : plural(av.poca, "aviso de «poca presión»", "avisos de «poca presión»"));
+  return partes.join(" y ");
 }
 const MENSAJES = {
-  "reciente": "Ya has avisado hace poco de este pueblo. Podrás volver a hacerlo dentro de media hora.",
+  "reciente": "Desde esta conexión ya se ha avisado hace poco de este pueblo. Se puede volver a avisar pasada media hora.",
   "limite-pueblos": "Ya has avisado hoy de dos pueblos. Es el máximo, para que una sola persona no pueda llenar el mapa.",
   "limite-diario": "Hoy ya han llegado muchos avisos de este pueblo. Prueba mañana.",
   "saturado": "Están llegando muchos avisos a la vez. Prueba dentro de un rato.",
@@ -566,7 +629,10 @@ function mostrarPaso2(estado) {
 function ocultarPaso2() { E.paso2 = null; $("paso2").hidden = true; $("paso1").hidden = false; }
 async function enviarAviso(estado, dias) {
   if (!E.pueblo) return;
-  const msg = $("estado-envio");
+  const msg = $("estado-envio"), id = E.pueblo;
+  const cuantos = () => Number(E.avisos && E.avisos.ahora && E.avisos.ahora[id] && E.avisos.ahora[id][estado]) || 0;
+  const antes = cuantos();
+  let guardado = false;
   const botones = [...$("avisar").querySelectorAll("button")];
   botones.forEach((b) => { b.disabled = true; });
   msg.textContent = "Enviando…";
@@ -583,12 +649,18 @@ async function enviarAviso(estado, dias) {
       const r = await fetch(CONFIG.api.replace(/\/+$/, "") + "/aviso", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ localidad: E.pueblo, estado, dias }) });
       let datos = {};
       try { datos = await r.json(); } catch (e) { datos = {}; }
+      guardado = r.status === 201 && datos.cuenta !== false;
       if (r.status === 201) msg.textContent = datos.cuenta === false ? "No se ha guardado: el aviso llega desde fuera de España (por ejemplo, a través de una VPN)." : "Aviso recibido. Gracias.";
       else msg.textContent = MENSAJES[datos.error] || "No se ha podido guardar el aviso. Prueba más tarde.";
     } catch (e) { msg.textContent = "No se ha podido enviar: no hay conexión con el servidor de avisos."; }
   }
   ocultarPaso2();
   await cargarAvisos(true);
+  // El servidor puede tardar un minuto en contarlo: mientras tanto se suma aquí, para que quien avisa lo vea.
+  if (guardado && E.avisos && cuantos() <= antes) {
+    const a = E.avisos.ahora[id] || { sin: 0, poca: 0, con: 0 };
+    a[estado] = antes + 1; E.avisos.ahora[id] = a;
+  }
   pintarTodo();
   botones.forEach((b) => { b.disabled = false; });
 }
@@ -600,6 +672,8 @@ function pintarCabecera() {
   const leido = E.cal.leido ? new Date(E.cal.leido) : null;
   const diasViejo = leido ? (Date.now() - leido.getTime()) / 86400e3 : Infinity;
   const enlace = () => h("a", { href: FUENTE, rel: "noopener noreferrer" }, "calendario oficial");
+  if (E.deCopia || navigator.onLine === false) caja.append(h("p", { class: "aviso-datos" }, h("strong", {}, "Sin conexión o con muy poca cobertura"),
+    `Ves el calendario guardado en este aparato${leido ? `, leído el ${fDiaMes.format(leido)}` : ""}. Puede haber cambiado.`));
   if (!E.cal.completo) {
     caja.append(h("p", { class: "aviso-datos" }, h("strong", {}, "Faltan datos"),
       `Solo hay ${plural(E.cal.cortes.length, "corte cargado", "cortes cargados")}. Consulta el `, enlace(), "."));
@@ -623,12 +697,14 @@ function pintarSelector() {
     for (const l of grupos.get(mun).sort((a, b) => cmp(a.nombre, b.nombre))) og.append(h("option", { value: l.id }, l.nombre));
     sel.append(og);
   }
-  const guardado = recordar("pueblo");
+  const enlazado = (location.hash.match(/^#pueblo=([a-z0-9-]{1,60})$/) || [])[1]; // enlace que ha pasado un vecino: no cambia tu pueblo guardado
+  const guardado = enlazado && E.porId.has(enlazado) ? enlazado : recordar("pueblo");
   if (guardado && E.porId.has(guardado)) { E.pueblo = guardado; sel.value = guardado; }
   sel.addEventListener("change", () => elegirPueblo(sel.value));
 }
 function elegirPueblo(id) {
   E.pueblo = id; $("pueblo").value = id; recordar("pueblo", id);
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
   $("estado-envio").textContent = ""; ocultarPaso2();
   pintarTodo();
 }
@@ -643,13 +719,21 @@ function pintarPueblo() {
   }
   const nom = nombre(E.pueblo);
   const hoy = cortesDe(E.pueblo, E.hoy);
+  const sigue = cortesDe(E.pueblo, sumar(E.hoy, -1)).filter((c) => c.fin < c.inicio); // empezó ayer y acaba hoy
   const todos = E.porPueblo.get(E.pueblo) || [];
-  const proximo = todos.find((c) => c.fecha > E.hoy);
+  const futuros = todos.filter((c) => c.fecha > E.hoy), proximo = futuros[0];
   const delMes = todos.filter((c) => c.fecha.startsWith(E.hoy.slice(0, 7)));
+  const ultimoMes = [...E.meses].sort().pop(), hayHoy = hayCalendario(E.hoy);
   const lineas = [];
   if (hoy.length) {
     lineas.push(h("p", { class: "titular" }, `Hoy hay corte programado en ${nom}`));
-    lineas.push(h("p", {}, "Horario previsto: " + hoy.map(franja).join(" y ") + "."));
+    lineas.push(h("p", {}, "Horario previsto: " + juntar([...sigue.map((c) => `hasta las ${c.fin}, desde ayer`), ...hoy.map(franja)]) + "."));
+  } else if (sigue.length) {
+    lineas.push(h("p", { class: "titular" }, `Hoy hay corte programado en ${nom} hasta las ${sigue[0].fin}`));
+    lineas.push(h("p", {}, `Empezó ayer a las ${sigue[0].inicio}.`));
+  } else if (!hayHoy) {
+    lineas.push(h("p", { class: "titular" }, `Todavía no sabemos si hoy hay corte en ${nom}`));
+    lineas.push(h("p", {}, `El calendario de ${mesDe(E.hoy)} no está cargado. Míralo en el `, h("a", { href: FUENTE, rel: "noopener noreferrer" }, "calendario oficial"), "."));
   } else if (todos.length) {
     lineas.push(h("p", { class: "titular" }, `Hoy no hay corte programado en ${nom}`));
   } else {
@@ -657,18 +741,91 @@ function pintarPueblo() {
     const fechas = E.cal.cortes.map((c) => c.fecha).sort();
     if (fechas.length) lineas.push(h("p", {}, `No aparece en ningún corte del calendario oficial entre el ${fDiaMes.format(aFecha(fechas[0]))} y el ${fDiaMes.format(aFecha(fechas[fechas.length - 1]))}.`));
   }
-  if (proximo) lineas.push(h("p", {}, `Próximo corte: ${fLargo.format(aFecha(proximo.fecha))}, ${franja(proximo)}.`));
-  else if (todos.length) lineas.push(h("p", {}, "No hay más cortes en el calendario cargado."));
-  if (delMes.length) lineas.push(h("p", { class: "num" }, `En ${fMes.format(aFecha(E.hoy))}: ${plural(delMes.length, "corte programado", "cortes programados")}, ${nh.format(horasDe(delMes))} horas.`));
+  if (proximo) {
+    lineas.push(h("p", {}, "Próximo corte: ", h("strong", {}, fLargo.format(aFecha(proximo.fecha))), ` (${dentroDeDias(proximo.fecha)}), ${franja(proximo)}.`));
+    const luego = [...new Set(futuros.map((c) => c.fecha))].slice(1, 4);
+    if (luego.length) lineas.push(h("p", {}, `Después: ${juntar(luego.map((f) => (f.slice(0, 7) === proximo.fecha.slice(0, 7) ? fSemana : fLargo).format(aFecha(f)).replace(",", "")))}.`));
+  } else if (todos.length && hayHoy) lineas.push(h("p", {}, `No hay más cortes previstos en ${mesDe(ultimoMes + "-01")}. El calendario del mes siguiente todavía no está publicado.`));
+  if (delMes.length) lineas.push(h("p", { class: "num" }, `En ${mesDe(E.hoy)}: ${plural(delMes.length, "corte programado", "cortes programados")}, ${nh.format(horasDe(delMes))} horas.`));
   const av = avisoDe(E.pueblo);
-  if (av) lineas.push(h("p", {}, "Vecinos en las últimas 6 horas: " + textoAviso(av) + "."));
-  lineas.push(h("p", { class: "mudo" }, "Las averías y los cortes de última hora no salen en el calendario."));
-  caja.append(h("div", { class: "respuesta " + (hoy.length ? "hay-corte" : "sin-corte") }, lineas));
+  if (av) lineas.push(h("p", {}, "Vecinos en las últimas 6 horas: " + textoAviso(av) + ", sin comprobar" + (av.resuelto ? `, y ${plural(av.con, "aviso", "avisos")} de que sí hay agua` : "") + "."));
+  const leido = E.cal.leido ? new Date(E.cal.leido) : null, diaLeido = leido ? fHoy.format(leido) : "";
+  lineas.push(h("p", { class: "mudo pequeno" }, "Las averías y los cortes de última hora no salen en el calendario." + (leido ? ` Calendario oficial leído ${diaLeido === E.hoy ? "hoy" : diaLeido === sumar(E.hoy, -1) ? "ayer" : "el " + fDiaMes.format(aFecha(diaLeido))} a las ${fHora.format(leido)}.` : "")));
+  const acciones = h("div", { class: "acciones" });
+  const estadoAccion = h("p", { class: "pequeno", role: "status" });
+  if (futuros.length && !enRedSocial() && !(esIOS() && instalada())) {
+    const b = h("button", { type: "button", class: "boton chico" }, futuros.length === 1 ? "Apuntar en mi calendario" : `Apuntar los ${futuros.length} en mi calendario`);
+    b.addEventListener("click", () => { descargarCalendario(E.pueblo, futuros); estadoAccion.textContent = "Abre el archivo descargado y guárdalos en tu calendario. Llevan un recordatorio a las ocho de la tarde del día anterior. Si el calendario oficial cambia, no se actualizan solos."; });
+    acciones.append(b);
+  }
+  const comp = h("button", { type: "button", class: "boton chico" }, "Compartir");
+  comp.addEventListener("click", async () => { estadoAccion.textContent = await compartir(E.pueblo, hoy.concat(sigue), proximo); });
+  acciones.append(comp);
+  lineas.push(acciones, estadoAccion);
+  caja.append(h("div", { class: "respuesta " + (hoy.length || sigue.length ? "hay-corte" : hayHoy ? "sin-corte" : "sin-datos") }, lineas));
 
   avisar.hidden = !avisosActivos();
   const pregunta = vaciar($("pregunta-aviso"));
-  pregunta.append(av ? `Hay vecinos de ${nom} que dicen que ${av.sin ? "no tienen agua" : "tienen poca presión"}. ¿Y tú? ` : `¿Tienes agua ahora en ${nom}? `);
+  pregunta.append(av ? `Hay avisos de ${av.sin ? "falta de agua" : "poca presión"} en ${nom}. ¿Tú tienes agua ahora? ` : `¿Tienes agua ahora en ${nom}? `);
   if (CONFIG.prueba) pregunta.append(h("span", { class: "etiqueta-prueba" }, "Modo de prueba"));
+}
+
+/* ---------- Compartir y apuntar en el calendario ---------- */
+async function compartir(id, hoy, proximo) {
+  const url = location.href.split("#")[0] + "#pueblo=" + id;
+  const texto = hoy.length ? `Hoy hay corte de agua programado en ${nombre(id)}.`
+    : proximo ? `Próximo corte de agua programado en ${nombre(id)}: ${fLargo.format(aFecha(proximo.fecha))}.`
+    : `Cortes de agua programados en ${nombre(id)}.`;
+  if (navigator.share) {
+    try { await navigator.share({ text: texto, url }); return ""; } catch (e) { if (e.name === "AbortError") return ""; }
+  }
+  try { await navigator.clipboard.writeText(texto + " " + url); return "Copiado. Ya lo puedes pegar en un mensaje."; }
+  catch (e) { return "Copia esta dirección: " + url; }
+}
+// Archivo .ics: se crea en el propio aparato, no pasa por ningún servidor.
+function textoCalendario(id, cortes) {
+  const junto = (iso, hhmm) => iso.replace(/-/g, "") + (hhmm ? "T" + hhmm.replace(":", "") + "00" : "");
+  const sello = new Date().toISOString().replace(/[-:]|\.\d+/g, "");
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Hay agua hoy//ES", "CALSCALE:GREGORIAN"];
+  for (const c of cortes) {
+    L.push("BEGIN:VEVENT", `UID:${c.fecha}-${c.inicio.replace(":", "")}-${id}@hayaguahoy.com`, "DTSTAMP:" + sello);
+    if (todoElDia(c)) L.push("DTSTART;VALUE=DATE:" + junto(c.fecha), "DTEND;VALUE=DATE:" + junto(sumar(c.fecha, 1)));
+    else L.push("DTSTART:" + junto(c.fecha, c.inicio), "DTEND:" + junto(c.fin <= c.inicio ? sumar(c.fecha, 1) : c.fecha, c.fin));
+    L.push("SUMMARY:Corte de agua en " + nombre(id), "TRANSP:TRANSPARENT", "DESCRIPTION:Puede cambiar. Míralo en hayaguahoy.com",
+      "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Mañana hay corte de agua", `TRIGGER:-PT${minutos(c.inicio) + 240}M`, "END:VALARM", "END:VEVENT");
+  }
+  L.push("END:VCALENDAR");
+  return L.join("\r\n") + "\r\n";
+}
+function descargarCalendario(id, cortes) {
+  const url = URL.createObjectURL(new Blob([textoCalendario(id, cortes)], { type: "text/calendar;charset=utf-8" }));
+  const a = h("a", { href: url, download: `cortes-agua-${id}.ics`, hidden: true });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60e3);
+}
+
+/* ---------- Instalar en la pantalla de inicio ---------- */
+let instalar = null; // Chrome y Edge avisan de que la página se puede instalar con un botón
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); instalar = e; pintarApp(); });
+window.addEventListener("appinstalled", () => { instalar = null; $("s-app").hidden = true; });
+function pintarApp() {
+  $("s-app").hidden = instalada();
+  const caja = vaciar($("pasos-app"));
+  if (enRedSocial()) {
+    caja.append(h("p", {}, "Estás viendo la página dentro de otra app, y desde aquí no se puede instalar. Abre el menú de los tres puntos, elige abrirla en el navegador y vuelve a este apartado."));
+    return;
+  }
+  if (instalar) {
+    const b = h("button", { type: "button", class: "boton" }, "Instalar");
+    b.addEventListener("click", async () => { const i = instalar; instalar = null; await i.prompt(); pintarApp(); });
+    caja.append(b);
+    return;
+  }
+  const android = /Android/.test(navigator.userAgent), ios = esIOS();
+  const pasos = (titulo, abierto, lista) => h("details", { open: abierto }, h("summary", {}, titulo), h("ol", {}, lista.map((x) => h("li", {}, x))));
+  const iphone = pasos("En iPhone o iPad", ios, ["Abre hayaguahoy.com en Safari.", "Pulsa el botón de compartir, el cuadrado con una flecha hacia arriba. Si no lo ves, pulsa antes los tres puntos.", "Baja y elige «Añadir a pantalla de inicio».", "Pulsa «Añadir»."]);
+  const and = pasos("En Android", android, ["Abre hayaguahoy.com en Chrome.", "Pulsa los tres puntos de arriba a la derecha.", "Elige «Añadir a pantalla de inicio» o «Instalar aplicación».", "Confirma."]);
+  caja.append(ios ? iphone : and, ios ? and : iphone);
 }
 
 /* ---------- Mapa ---------- */
@@ -712,10 +869,11 @@ function posicion(l) {
   l._pos = p;
   return p;
 }
-function mezcla(parteSin) { // 1 = todos sin agua (rojo); 0 = todos con poca presión (naranja)
-  const a = [232, 140, 0], b = [196, 36, 22];
+function colorVecinos(parteSin) { // naranja oscuro: sin agua; amarillo: poca presión. Nunca rojo, que es el color de los cortes oficiales
+  const a = [242, 183, 5], b = [214, 92, 0];
   return "rgb(" + a.map((v, i) => Math.round(v + (b[i] - v) * parteSin)).join(",") + ")";
 }
+const rombo = (x, y, r) => `M${x},${y - r}L${x + r},${y}L${x},${y + r}L${x - r},${y}Z`;
 function montarMapa() {
   const lienzo = $("mapa-lienzo");
   svgMapa = s("svg", { role: "img" });
@@ -776,7 +934,7 @@ function pista(texto, temporal) {
   if (temporal) pistaTemporal = setTimeout(() => pista(), 3500);
 }
 function textoPista() {
-  if (tactil()) return E.mapa.abierto ? "Arrastra con un dedo para moverte y pellizca para acercar." : "Toca un pueblo para ver sus datos. Para moverte por el mapa, ábrelo en pantalla completa.";
+  if (tactil()) return E.mapa.abierto ? "Arrastra con un dedo para moverte y pellizca para acercar." : "Toca un pueblo para ver sus datos.";
   return E.mapa.abierto ? "Arrastra para moverte y usa la rueda para acercar. Esc para salir." : "Haz clic en un pueblo para ver sus datos. Arrastra para moverte; Ctrl + rueda para acercar.";
 }
 function eventosMapa(el) {
@@ -883,11 +1041,11 @@ function pintarFicha() {
   vaciar(f);
   f.className = "ficha" + (hoy.length || (E.mapa.modo === "dia" && elDia.length) ? " corte" : "");
   f.append(h("h3", {}, l.nombre, h("span", { class: "mudo", style: "font-weight:500" }, ` · ${l.municipio}`)));
-  f.append(h("p", {}, hoy.length ? `Hoy: corte programado, ${hoy.map(franja).join(" y ")}.` : "Hoy: sin corte programado."));
-  if (E.mapa.modo === "dia" && E.dia !== E.hoy) f.append(h("p", {}, `${mayus(fLargo.format(aFecha(E.dia)))}: ` + (elDia.length ? `corte programado, ${elDia.map(franja).join(" y ")}.` : "sin corte programado.")));
+  f.append(h("p", {}, hoy.length ? `Hoy: corte programado, ${hoy.map(franja).join(" y ")}.` : hayCalendario(E.hoy) ? "Hoy: sin corte programado." : `Hoy: sin datos. Falta el calendario de ${mesDe(E.hoy)}.`));
+  if (E.mapa.modo === "dia" && E.dia !== E.hoy) f.append(h("p", {}, `${mayus(fLargo.format(aFecha(E.dia)))}: ` + (elDia.length ? `corte programado, ${elDia.map(franja).join(" y ")}.` : hayCalendario(E.dia) ? "sin corte programado." : "todavía no hay calendario.")));
   if (prox) f.append(h("p", {}, `Próximo corte: ${fLargo.format(aFecha(prox.fecha))}.`));
-  f.append(h("p", { class: "num" }, `En ${fMes.format(aFecha(E.dia))}: ` + (delMes.length ? `${plural(delMes.length, "corte", "cortes")}, ${nh.format(horasDe(delMes))} horas.` : "ningún corte programado.")));
-  if (av) f.append(h("p", {}, `Avisos de vecinos ahora: ${textoAviso(av)}` + (av.contrastado ? "." : " (sin contrastar).")));
+  if (hayCalendario(E.dia)) f.append(h("p", { class: "num" }, `En ${fMes.format(aFecha(E.dia))}: ` + (delMes.length ? `${plural(delMes.length, "corte", "cortes")}, ${nh.format(horasDe(delMes))} horas.` : "ningún corte programado.")));
+  if (av) f.append(h("p", {}, `Avisos de vecinos ahora: ${textoAviso(av)}, sin comprobar${av.resuelto ? ". " + mayus(av.clase) : ""}.`));
   const acciones = h("div", { class: "acciones" });
   if (E.pueblo !== id) { const b = h("button", { type: "button", class: "boton chico" }, "Es mi pueblo"); b.addEventListener("click", () => elegirPueblo(id)); acciones.append(b); }
   const c = h("button", { type: "button", class: "boton chico" }, "Cerrar"); c.addEventListener("click", cerrarFicha); acciones.append(c);
@@ -902,7 +1060,7 @@ function calcularMarcas() {
     for (const c of E.cal.cortes) if (c.fecha.startsWith(mes)) horas.set(c.localidad, (horas.get(c.localidad) || 0) + duracion(c));
     hmax = Math.max(1, ...horas.values());
     if (M.avisos && avisosActivos() && E.avisos) for (const d of E.avisos.dias || []) {
-      if (d.fecha && d.fecha.startsWith(mes) && !cortesDe(d.localidad, d.fecha).length) diasFuera.set(d.localidad, (diasFuera.get(d.localidad) || 0) + 1);
+      if (d.fecha && d.fecha.startsWith(mes) && hayCalendario(d.fecha) && !cortesDe(d.localidad, d.fecha).length) diasFuera.set(d.localidad, (diasFuera.get(d.localidad) || 0) + 1);
     }
   }
   for (const l of E.locs) {
@@ -912,10 +1070,13 @@ function calcularMarcas() {
     if (M.modo === "dia") {
       const corte = M.cortes && cortesDe(l.id, E.dia).length > 0;
       const av = M.avisos && esHoy && avisosActivos() ? avisoDe(l.id) : null;
+      if (corte) Object.assign(m, { r: 7, color: "var(--corte)", borde: "var(--picon)", grosor: 1.5, prioridad: 2 });
       if (av) {
         const n = av.sin + av.poca;
-        Object.assign(m, { r: Math.min(18, 5 + 2.4 * Math.sqrt(n)), color: mezcla(av.sin / n), opacidad: av.contrastado ? 0.92 : 0.35, borde: corte ? "var(--picon)" : mezcla(av.sin / n), grosor: corte ? 2.5 : 1.5, discont: !av.contrastado && !corte, prioridad: 3 + n });
-      } else if (corte) Object.assign(m, { r: 7, color: "var(--corte)", borde: "var(--picon)", grosor: 1.5, prioridad: 2 });
+        Object.assign(m, { rombo: Math.min(16, 6.5 + 1.8 * Math.sqrt(n)), romboColor: colorVecinos(av.sin / n), romboOpacidad: av.contrastado ? 1 : 0.55, prioridad: 3 + n });
+        if (corte) m.r = m.rombo + 3;
+      } else if (corte) { /* ya está puesto */ }
+      else if (M.cortes && !hayCalendario(E.dia)) { /* sin calendario: punto gris */ }
       else if (M.cortes) Object.assign(m, { r: 4, color: "var(--agua)", prioridad: 0.5 });
     } else {
       const hh = horas.get(l.id) || 0;
@@ -925,7 +1086,7 @@ function calcularMarcas() {
     }
     lista.push(m);
   }
-  lista.sort((a, b) => b.r - a.r);
+  lista.sort((a, b) => (a.rombo || 0) - (b.rombo || 0) || b.r - a.r);
   M.marcas = lista;
 }
 function dibujarMapa() {
@@ -934,11 +1095,12 @@ function dibujarMapa() {
   vaciar(gPuntos); vaciar(gTextos);
   const rel = V.s / V.fit, crece = Math.min(1.5, Math.max(1, Math.sqrt(rel) * 0.85));
   for (const m of E.mapa.marcas) {
-    m.x = m.wx * V.s + V.tx; m.y = m.wy * V.s + V.ty; m.rr = m.r * crece;
+    m.x = m.wx * V.s + V.tx; m.y = m.wy * V.s + V.ty; m.rr = Math.max(m.r, m.rombo || 0) * crece;
     if (m.x < -40 || m.y < -40 || m.x > V.W + 40 || m.y > V.H + 40) { m.x = null; continue; }
-    const c = s("circle", { cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: m.rr.toFixed(1), fill: m.color, "fill-opacity": m.opacidad });
+    const c = s("circle", { cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: (m.r * crece).toFixed(1), fill: m.color, "fill-opacity": m.opacidad });
     if (m.borde) { c.setAttribute("stroke", m.borde); c.setAttribute("stroke-width", m.grosor); if (m.discont) c.setAttribute("stroke-dasharray", "3 2"); }
-    gPuntos.append(c);
+    if (!m.rombo || m.r > m.rombo) gPuntos.append(c);
+    if (m.rombo) gPuntos.append(s("path", { d: rombo(+m.x.toFixed(1), +m.y.toFixed(1), +(m.rombo * crece).toFixed(1)), fill: m.romboColor, "fill-opacity": m.romboOpacidad, stroke: "#fff", "stroke-width": 1.5 }));
     if (m.anillo) gPuntos.append(s("circle", { cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: (m.rr + 4).toFixed(1), fill: "none", stroke: m.anillo, "stroke-width": 3 }));
     if (m.id === E.pueblo) gPuntos.append(s("circle", { cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: (m.rr + 5).toFixed(1), fill: "none", stroke: "var(--picon)", "stroke-width": 2.5 }));
     if (m.id === E.mapa.sel) gPuntos.append(s("circle", { cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: (m.rr + 8).toFixed(1), fill: "none", stroke: "var(--picon)", "stroke-width": 2, "stroke-dasharray": "4 3" }));
@@ -947,7 +1109,7 @@ function dibujarMapa() {
   const raiz = parseFloat(getComputedStyle(document.documentElement).fontSize) || 17;
   const fs = Math.round(raiz * 0.72);
   const cajas = E.mapa.marcas.filter((m) => m.x != null && m.prioridad >= 1).map((m) => [m.x - m.rr, m.y - m.rr, m.x + m.rr, m.y + m.rr]);
-  cajas.push([V.W - 64, 0, V.W, 230]); // columna de botones
+  cajas.push([0, 0, 64, 230]); // columna de botones
   const libre = (c) => c[0] >= 2 && c[2] <= V.W - 2 && c[1] >= 2 && c[3] <= V.H - 2 && !cajas.some((o) => c[0] < o[2] && c[2] > o[0] && c[1] < o[3] && c[3] > o[1]);
   const candidatos = E.mapa.marcas.filter((m) => m.x != null && (m.prioridad >= 1 || m.id === E.pueblo || m.id === E.mapa.sel || rel > 2.2))
     .sort((a, b) => ((b.id === E.mapa.sel) * 100 + (b.id === E.pueblo) * 50 + b.prioridad) - ((a.id === E.mapa.sel) * 100 + (a.id === E.pueblo) * 50 + a.prioridad));
@@ -974,15 +1136,16 @@ function pintarLeyenda() {
   const punto = (r, color, extra) => s("circle", Object.assign({ cx: 9, cy: 9, r, fill: color }, extra || {}));
   if (M.modo === "dia") {
     if (M.cortes) {
-      ley.append(h("span", {}, marca(punto(6, "var(--corte)", { stroke: "var(--picon)", "stroke-width": 1.5 })), "Corte programado"));
-      ley.append(h("span", {}, marca(punto(4, "var(--agua)")), "Sin corte programado"));
+      if (!hayCalendario(E.dia)) ley.append(h("span", {}, marca(punto(4, "var(--punto)")), `Sin datos: falta el calendario de ${mesDe(E.dia)}`));
+      else ley.append(h("span", {}, marca(punto(6, "var(--corte)", { stroke: "var(--picon)", "stroke-width": 1.5 })), "Corte programado"));
+      if (hayCalendario(E.dia)) ley.append(h("span", {}, marca(punto(4, "var(--agua)")), "Sin corte programado"));
     }
     if (M.avisos && avisosActivos()) {
       if (E.dia !== E.hoy) ley.append(h("span", {}, "Los avisos de vecinos solo se ven en el día de hoy."));
       else {
-        ley.append(h("span", {}, marca(punto(7.5, mezcla(1))), "Vecinos sin agua"));
-        ley.append(h("span", {}, marca(punto(7.5, mezcla(0))), "Vecinos con poca presión"));
-        ley.append(h("span", {}, "Cuantos más vecinos avisan, más grande el círculo. Tenue: menos de tres avisos."));
+        ley.append(h("span", {}, marca(s("path", { d: rombo(9, 9, 8.5), fill: colorVecinos(1) })), "Vecinos sin agua, sin comprobar"));
+        ley.append(h("span", {}, marca(s("path", { d: rombo(9, 9, 8.5), fill: colorVecinos(0) })), "Vecinos con poca presión, sin comprobar"));
+        ley.append(h("span", {}, "Más grande, más avisos." + (umbral() > 1 ? ` Tenue: menos de ${umbral()} avisos.` : "")));
       }
     }
   } else {
@@ -1005,8 +1168,9 @@ function moverDia(n) {
   pintarSeccionMapa();
 }
 function pintarSeccionMapa() {
+  if (!svgMapa) return;
   const M = E.mapa, esHoy = E.dia === E.hoy, mesActual = E.dia.slice(0, 7) === E.hoy.slice(0, 7);
-  for (const b of document.querySelectorAll(".segmento button")) b.setAttribute("aria-checked", String(b.dataset.modo === M.modo));
+  for (const b of document.querySelectorAll(".segmento button")) b.setAttribute("aria-pressed", String(b.dataset.modo === M.modo));
   $("capa-avisos-l").hidden = !avisosActivos();
   if (M.modo === "dia") {
     $("dia-cual").textContent = (esHoy ? "Hoy, " : "") + fLargo.format(aFecha(E.dia));
@@ -1023,13 +1187,16 @@ function pintarSeccionMapa() {
 }
 function resumenMapa() {
   if (E.mapa.modo === "mes") return `Mapa de Lanzarote y La Graciosa con las horas de corte programadas en ${fMesAnio.format(aFecha(E.dia))}. Debajo del mapa está la misma información en texto.`;
+  if (!hayCalendario(E.dia)) return `Mapa de Lanzarote y La Graciosa. Todavía no hay calendario de ${fMesAnio.format(aFecha(E.dia))}.`;
   const n = new Set((E.porFecha.get(E.dia) || []).map((c) => c.localidad)).size;
   return `Mapa de Lanzarote y La Graciosa. ${n ? plural(n, "pueblo con corte programado", "pueblos con corte programado") : "Ningún pueblo con corte programado"} el ${fLargo.format(aFecha(E.dia))}. Debajo del mapa está la lista.`;
 }
 function pintarResumen() {
   const caja = vaciar($("dia-resumen")), vec = vaciar($("dia-vecinos"));
   const sinPunto = E.locs.filter((l) => typeof l.lat !== "number").map((l) => l.nombre).sort(cmp);
-  if (E.mapa.modo === "mes") {
+  if (!hayCalendario(E.dia)) {
+    caja.append(h("p", {}, `El calendario de ${fMesAnio.format(aFecha(E.dia))} ${E.dia > E.hoy ? "todavía no está publicado" : "no está cargado"}.`));
+  } else if (E.mapa.modo === "mes") {
     const mes = E.dia.slice(0, 7), delMes = E.cal.cortes.filter((c) => c.fecha.startsWith(mes));
     const n = new Set(delMes.map((c) => c.localidad)).size;
     caja.append(h("p", { class: "cifra num" + (n ? " hay" : "") }, h("b", {}, nf.format(n)), h("span", {}, n === 1 ? "pueblo con algún corte programado" : "pueblos con algún corte programado")));
@@ -1059,10 +1226,9 @@ function pintarResumen() {
     else {
       const ul = h("ul");
       for (const [l, a] of filas) {
-        const clase = !a.contrastado ? "sin contrastar" : a.fuera ? "fuera del calendario" : "coincide con el corte programado";
-        ul.append(h("li", { class: !a.contrastado ? "" : a.fuera ? "fuera" : "dentro" }, h("strong", {}, l.nombre), ": " + textoAviso(a) + " · ", h("span", { class: "clase" }, clase)));
+        ul.append(h("li", { class: a.contrastado ? "fuera" : "" }, h("strong", {}, l.nombre), ": " + textoAviso(a) + (a.clase ? " · " : ""), h("span", { class: "clase" }, a.clase)));
       }
-      bloque.append(ul, h("p", { class: "mudo pequeno", style: "margin-top:6px" }, "Un pueblo cuenta como afectado a partir de tres avisos."));
+      bloque.append(ul, h("p", { class: "mudo pequeno", style: "margin-top:6px" }, umbral() > 1 ? `Un pueblo cuenta como afectado a partir de ${umbral()} avisos.` : "Son avisos de la gente, no datos oficiales. Uno solo puede ser un error."));
     }
     if (CONFIG.prueba) {
       const b = h("button", { type: "button", class: "boton chico", style: "margin-top:12px" }, prueba.ejemplos ? "Quitar los vecinos de ejemplo" : "Ver el mapa con vecinos de ejemplo");
@@ -1084,12 +1250,12 @@ function pintarSemana() {
     const tira = h("div", { class: "tu-semana" });
     for (const d of dias) {
       const cs = cortesDe(E.pueblo, d);
-      tira.append(h("div", { class: "dia" + (cs.length ? " corte" : "") + (d === E.hoy ? " hoy" : "") }, h("b", {}, fCorto.format(aFecha(d)).replace(",", "")), cs.length ? (cs.every(todoElDia) ? "Corte" : cs.map((c) => `${c.inicio}–${c.fin}`).join(" ")) : "Sin corte"));
+      tira.append(h("div", { class: "dia" + (cs.length ? " corte" : "") + (d === E.hoy ? " hoy" : "") }, h("b", {}, fCorto.format(aFecha(d)).replace(",", "")), cs.length ? (cs.every(todoElDia) ? "Corte" : cs.map((c) => `${c.inicio}–${c.fin}`).join(" ")) : hayCalendario(d) ? "Sin corte" : "Sin datos"));
     }
     caja.append(tira);
   }
   const ids = [...new Set(dias.flatMap((d) => (E.porFecha.get(d) || []).map((c) => c.localidad)))];
-  if (!ids.length) { caja.append(h("p", { class: "mudo" }, "El calendario no prevé cortes esta semana.")); return; }
+  if (!ids.length) { caja.append(h("p", { class: "mudo" }, dias.every(hayCalendario) ? "El calendario no prevé cortes esta semana." : "El calendario de esos días todavía no está publicado.")); return; }
 
   // Pantallas anchas: tabla
   const tabla = h("table", { class: "semana num" });
@@ -1103,7 +1269,7 @@ function pintarSemana() {
     for (const l of porMun.get(mun).sort((a, b) => cmp(a.nombre, b.nombre))) {
       cuerpo.append(h("tr", { class: l.id === E.pueblo ? "mio" : "" }, h("th", { scope: "row" }, l.nombre), dias.map((d) => {
         const cs = cortesDe(l.id, d);
-        if (!cs.length) return h("td", { class: d === E.hoy ? "hoy" : "" }, h("span", { class: "oculto-visual" }, "sin corte"));
+        if (!cs.length) return h("td", { class: d === E.hoy ? "hoy" : "" }, h("span", { class: "oculto-visual" }, hayCalendario(d) ? "sin corte" : "sin datos"));
         return h("td", { class: "corte" + (d === E.hoy ? " hoy" : ""), title: cs.map(franja).join(" y ") }, `${nh.format(horasDe(cs))} h`, h("span", { class: "oculto-visual" }, " de corte, " + cs.map(franja).join(" y ")));
       })));
     }
@@ -1118,7 +1284,7 @@ function pintarSemana() {
     const porM = new Map();
     for (const c of cs) { const l = E.porId.get(c.localidad); if (!porM.has(l.municipio)) porM.set(l.municipio, new Set()); porM.get(l.municipio).add(c.localidad); }
     const bloque = h("div", { class: "dia-bloque" + (cs.length ? " hay" : "") + (d === E.hoy ? " hoy" : "") }, h("h3", {}, fSemana.format(aFecha(d))));
-    if (!cs.length) bloque.append(h("p", { class: "mudo" }, "Sin cortes programados."));
+    if (!cs.length) bloque.append(h("p", { class: "mudo" }, hayCalendario(d) ? "Sin cortes programados." : "Todavía no hay calendario."));
     for (const mun of [...porM.keys()].sort(cmp)) {
       const p = h("p", {}, h("strong", {}, mun + ": "));
       [...porM.get(mun)].sort((a, b) => cmp(nombre(a), nombre(b))).forEach((id, i) => {
@@ -1145,12 +1311,13 @@ const conHoras = (horas) => (horas >= 24 ? ` (${nf.format(Math.round(horas))} h)
 function pintarCuenta() {
   const mes = E.hoy.slice(0, 7), nomMes = fMes.format(aFecha(E.hoy));
   const delMes = E.cal.cortes.filter((c) => c.fecha.startsWith(mes));
+  $("s-mes").classList.toggle("sin-mes", !delMes.length);
   const horasMes = horasDe(delMes), horasHastaHoy = horasDe(delMes.filter((c) => c.fecha <= E.hoy));
   const pueblosMes = new Set(delMes.map((c) => c.localidad));
-  $("cuenta-bajada").textContent = `Lo que el calendario oficial tiene programado para ${fMesAnio.format(aFecha(E.hoy))}. Se suma el tiempo de todos los pueblos: un día entero de corte en dos pueblos cuenta como dos días.`;
+  $("cuenta-bajada").textContent = !delMes.length ? `El calendario de ${fMesAnio.format(aFecha(E.hoy))} todavía no está cargado. Cuando salga, aquí verás la cuenta del mes.` : `Lo que el calendario oficial tiene programado para ${fMesAnio.format(aFecha(E.hoy))}. Se suma el tiempo de todos los pueblos: un día entero de corte en dos pueblos cuenta como dos días.`;
   const cifras = vaciar($("cifras"));
   const cifra = (valor, texto, clase) => h("div", { class: clase || "" }, h("b", { class: "num" }, valor), h("span", {}, texto));
-  cifras.append(
+  if (delMes.length) cifras.append(
     cifra(nf.format(delMes.length), `cortes programados en ${nomMes}`),
     cifra(nf.format(pueblosMes.size), "pueblos con algún corte"),
     cifra(enDias(horasMes), `de corte en ${nomMes}, sumando todos los pueblos${conHoras(horasMes)}`),
@@ -1160,16 +1327,19 @@ function pintarCuenta() {
   const primero = E.cal.cortes.reduce((m, c) => (!m || c.fecha < m ? c.fecha : m), null);
   if (primero && primero.slice(0, 7) < mes) cifras.append(cifra(enDias(horasDe(pasados)), `de corte desde ${fMesAnio.format(aFecha(primero))} hasta hoy, sumando todos los pueblos${conHoras(horasDe(pasados))}`));
   if (avisosActivos() && E.avisos) {
-    const fuera = (E.avisos.dias || []).filter((d) => cortesDe(d.localidad, d.fecha).length === 0);
+    const fuera = (E.avisos.dias || []).filter((d) => hayCalendario(d.fecha) && cortesDe(d.localidad, d.fecha).length === 0);
     const desde = E.avisos.desde ? ` desde el ${fDiaMes.format(aFecha(E.avisos.desde))}` : "";
-    cifras.append(cifra(nf.format(fuera.length), `${fuera.length === 1 ? "día" : "días"} sin agua fuera del calendario según los vecinos (tres o más avisos, sin comprobar)${desde}`, "vecinal"));
+    cifras.append(cifra(nf.format(fuera.length), `${fuera.length === 1 ? "día" : "días"} sin agua fuera del calendario según los vecinos (${umbral() > 1 ? `${umbral()} o más avisos` : "con un aviso basta"}, sin comprobar)${desde}`, "vecinal"));
   }
   const porPueblo = [...pueblosMes].map((id) => [id, horasDe(delMes.filter((c) => c.localidad === id))]).sort((a, b) => b[1] - a[1] || cmp(nombre(a[0]), nombre(b[0])));
   $("t-barras").textContent = porPueblo.length ? `Tiempo sin agua programado por pueblo en ${nomMes}` : "";
   const barras = vaciar($("barras")), max = porPueblo.length ? porPueblo[0][1] : 1;
-  for (const [id, horas] of porPueblo) barras.append(h("li", {}, h("span", {}, nombre(id)), h("span", { class: "b", "aria-hidden": "true" }, h("i", { style: `width:${(100 * horas / max).toFixed(1)}%` })), h("span", { class: "h num" }, enDias(horas), horas >= 24 ? h("small", {}, ` ${nf.format(Math.round(horas))} h`) : "")));
+  const corta = porPueblo.length > 10 && !E.barrasTodas;
+  $("barras-mas").hidden = porPueblo.length <= 10;
+  $("barras-mas").textContent = corta ? `Ver los ${porPueblo.length} pueblos` : "Ver menos";
+  for (const [id, horas] of corta ? porPueblo.slice(0, 8) : porPueblo) barras.append(h("li", {}, h("span", {}, nombre(id)), h("span", { class: "b", "aria-hidden": "true" }, h("i", { style: `width:${(100 * horas / max).toFixed(1)}%` })), h("span", { class: "h num" }, enDias(horas), horas >= 24 ? h("small", {}, ` ${nf.format(Math.round(horas))} h`) : "")));
   const sinCortes = E.locs.filter((l) => !pueblosMes.has(l.id)).map((l) => l.nombre).sort(cmp);
-  $("fuera-cal").textContent = sinCortes.length && delMes.length ? `Sin cortes programados en ${nomMes}: ${sinCortes.join(", ")}.` : "";
+  $("fuera-cal").textContent = sinCortes.length && delMes.length && !corta ? `Sin cortes programados en ${nomMes}: ${sinCortes.join(", ")}.` : "";
   const porMes = new Map();
   for (const c of E.cal.cortes) porMes.set(c.fecha.slice(0, 7), (porMes.get(c.fecha.slice(0, 7)) || 0) + duracion(c));
   const lm = vaciar($("meses"));
@@ -1230,7 +1400,7 @@ function pintarMetodo() {
   else li("Los días que ya han pasado se guardan tal como estaban anunciados ese día, aunque el calendario cambie después.");
   if (avisosActivos()) {
     li("Los avisos de vecinos se juntan por pueblo. No se publican calles ni casas.");
-    li("Un pueblo cuenta como afectado a partir de tres avisos de «sin agua». Con menos, sale como «sin contrastar» y no entra en las cuentas.");
+    li(umbral() > 1 ? `Un pueblo cuenta como afectado a partir de ${umbral()} avisos. Con menos, sale como «sin contrastar» y no entra en las cuentas.` : "De momento basta un aviso para que un pueblo salga en el mapa, porque todavía avisa poca gente. Uno solo puede ser un error, así que los avisos llevan otra forma y otro color que los cortes oficiales.");
     li("Desde una misma conexión solo se puede avisar una vez cada media hora de cada pueblo. Hay además un máximo de avisos por pueblo y hora, para que nadie pueda llenar el mapa.");
     li("Los avisos que llegan desde fuera de España no se guardan.");
     li("No pedimos ningún dato, así que no sabemos si dos avisos son de la misma persona: basta con cambiar de conexión para avisar otra vez. Por eso los avisos de vecinos se enseñan siempre como «sin comprobar» y no se mezclan con los cortes del calendario oficial.");
@@ -1263,7 +1433,7 @@ function pintarIsla() {
   if (G) teselas.append(
     pieza(nf.format(Math.round(kwhPerdidos * G.co2_kg_kwh / 1e6) * 1000), "toneladas de CO₂", "aproximadamente, si toda esa electricidad salió de la red de la isla."),
     pieza(millones(perdido * (1 - G.conversion) / G.conversion), "millones de m³", "de salmuera devuelta al mar para producir esa agua."),
-    pieza(nf.format(Math.round(perdido * G.precio_m3 / 1e6)), "millones de euros", `es lo que valdría esa agua al precio medio del suministro en España (${nh.format(G.precio_m3)} €/m³).`));
+    pieza(nf.format(Math.round(perdido * G.precio_m3 / 1e6)), "millones de euros", `es lo que valdría esa agua al precio medio del suministro en España (${G.precio_m3.toLocaleString("es-ES", { minimumFractionDigits: 2 })} €/m³).`));
   caja.append(h("h3", { class: "teselas-titulo" }, `El agua que no se facturó en ${anio}`), teselas);
   if (G) caja.append(h("details", { class: "datos metodo-isla" }, h("summary", {}, "Cómo se ha calculado"),
     h("ul", {},
@@ -1302,7 +1472,7 @@ function pintarIsla() {
   P.serie.forEach((x) => { const f = pc && pc.serie.find((y) => y.anio === x.anio); if (f) { x.prod = f.produccion_m3; x.fact = f.consumo_total_m3; } });
   caja.append(h("section", { class: "grafica", "aria-labelledby": "g-perdidas" },
     h("h3", { id: "g-perdidas" }, desde50 && desde50 < conDato[conDato.length - 1].anio ? `Más de la mitad desde ${desde50}` : "Agua que no se factura, año a año"),
-    h("p", { class: "bajada" }, `Porcentaje del agua producida que no se llega a cobrar. Incluye fugas y roturas de la red, contadores que miden de menos, fraudes y usos sin contador: los datos oficiales no separan cada causa. En ${p0.anio} era el ${nf.format(Math.round(p0.pct))}\u00a0%.` + crecen + (P.serie.some((x) => x.anio === 2021) ? " El pico de 2021 es año de pandemia: con los hoteles cerrados se facturó mucho menos agua, aunque se siguió produciendo." : "") + (P.contrato ? ` La línea de arriba es lo máximo que permitía perder el contrato de 2013 (${P.contrato.pct}\u00a0%).` : "") + (P.referencia ? ` La de abajo, la media de España (${nh.format(P.referencia.pct)}\u00a0% en ${P.referencia.anio}).` : "")),
+    h("p", { class: "bajada" }, `Porcentaje del agua producida que no se llega a cobrar. Incluye fugas y roturas de la red, contadores que miden de menos, fraudes y usos sin contador: los datos oficiales no separan cada causa. En ${p0.anio} era el ${nf.format(Math.round(p0.pct))}\u00a0%.` + crecen + (P.serie.some((x) => x.anio === 2021) ? " El pico de 2021 es año de pandemia: con los hoteles cerrados se facturó mucho menos agua, aunque se siguió produciendo." : "") + (P.contrato ? ` La línea de arriba es el objetivo que fijaba el contrato de 2013: bajar las pérdidas al ${P.contrato.pct}\u00a0% en cinco años.` : "") + (P.referencia ? ` La de abajo, la media de España (${nh.format(P.referencia.pct)}\u00a0% en ${P.referencia.anio}).` : "")),
     g1,
     h("details", { class: "datos" }, h("summary", {}, "Ver los datos en tabla"),
       h("div", { style: "overflow-x:auto" }, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Año"), h("th", {}, "Producida (m³)"), h("th", {}, "Facturada (m³)"), h("th", {}, "No facturada"))),
@@ -1550,7 +1720,7 @@ function pintarPrivacidad() {
   const ul = vaciar($("privacidad"));
   const li = (...x) => ul.append(h("li", {}, ...x));
   li("Esta página no usa cookies.");
-  li("Tu navegador guarda tu pueblo y el tamaño de letra para la próxima vez. Se quedan en tu móvil o tu ordenador. Para quitarlos, borra los datos de esta página en el navegador.");
+  li("Tu navegador guarda tu pueblo y el tamaño de letra para la próxima vez, y una copia de la página y del calendario para poder abrirla sin cobertura. Se quedan en tu móvil o tu ordenador. Para quitarlos, borra los datos de esta página en el navegador.");
   if (CONFIG.api) li("La página se conecta al servidor de avisos (Cloudflare) para saber qué pueblos están sin agua y para sumar una visita al contador del día. El contador es solo un número por día.");
   if (avisosActivos()) {
     li("De los avisos solo guardamos cuántos hay de cada tipo en cada pueblo y cada día. No guardamos tu IP, ni la hora exacta, ni nada de tu móvil.");
@@ -1562,7 +1732,7 @@ function pintarPrivacidad() {
   if (CONFIG.contacto) li("Si tienes una pregunta sobre tus datos, escribe a ", h("a", { href: "mailto:" + CONFIG.contacto }, CONFIG.contacto), "." + (CONFIG.api ? " Como no guardamos nada que te identifique, no podremos encontrar tus avisos." : "") + " También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).");
 }
 
-function pintarTodo() { pintarPueblo(); pintarSeccionMapa(); pintarSemana(); pintarCuenta(); }
+function pintarTodo() { pintarMetodo(); pintarPueblo(); pintarSeccionMapa(); pintarSemana(); pintarCuenta(); }
 
 /* ---------- Navegación y letra ---------- */
 function controles() {
@@ -1577,6 +1747,8 @@ function controles() {
   for (const b of $("paso1").querySelectorAll("button")) b.addEventListener("click", () => b.dataset.estado === "con" ? enviarAviso("con", 0) : mostrarPaso2(b.dataset.estado));
   for (const b of $("paso2").querySelectorAll("button[data-dias]")) b.addEventListener("click", () => enviarAviso(E.paso2, Number(b.dataset.dias)));
   $("paso2-volver").addEventListener("click", ocultarPaso2);
+  $("barras-mas").addEventListener("click", () => { E.barrasTodas = !E.barrasTodas; pintarCuenta(); });
+  for (const a of document.querySelectorAll('a[href="#s-privacidad"]')) a.addEventListener("click", () => { $("s-privacidad").querySelector("details").open = true; });
   for (const a of document.querySelectorAll(".atajos a")) a.addEventListener("click", (e) => {
     const destino = document.getElementById(a.getAttribute("href").slice(1));
     if (!destino) return;
@@ -1600,7 +1772,7 @@ function ponerLetra(n) {
 
 /* ---------- Arranque ---------- */
 async function arrancar() {
-  const leer = (u) => fetch(u, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+  const leer = (u) => fetch(u, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(u); if (r.headers.get("X-Copia")) E.deCopia = true; return r.json(); });
   try {
     const [cal, catalogo] = await Promise.all([leer("datos/calendario.json"), leer("datos/localidades.json")]);
     prepararDatos(cal, catalogo);
@@ -1609,16 +1781,23 @@ async function arrancar() {
     vaciar($("avisos-datos")).append(h("p", { class: "aviso-datos" }, h("strong", {}, "No se han podido cargar los datos"), "Vuelve a intentarlo en un rato o consulta el ", h("a", { href: FUENTE, rel: "noopener noreferrer" }, "calendario oficial"), "."));
     return;
   }
+  // Primero lo importante: tu pueblo, la semana y el mes no esperan al mapa ni al servidor de avisos.
+  pintarCabecera(); pintarSelector(); pintarContacto(); pintarPrivacidad(); pintarApp(); controles(); pintarTodo();
+  const firma = () => JSON.stringify(E.avisos && [E.avisos.ahora, E.avisos.dias, E.avisos.umbral]);
+  const refrescar = async () => { const antes = firma(); await cargarAvisos(false); if (firma() !== antes) pintarTodo(); };
+  const avisos = cargarAvisos(false);
+  leer("datos/isla.json").catch(() => null).then((d) => { E.isla = d; pintarIsla(); });
   try { E.costa = await leer("datos/costa.json"); } catch (e) { E.costa = null; }
-  try { E.isla = await leer("datos/isla.json"); } catch (e) { E.isla = null; }
-  pintarCabecera(); pintarSelector(); pintarContacto(); pintarMetodo(); pintarPrivacidad(); controles();
-  montarMapa();
-  pintarIsla();
-  await cargarAvisos(false);
+  montarMapa(); pintarSeccionMapa();
+  await avisos;
   pintarTodo();
-  if (CONFIG.api) setInterval(async () => { if (!document.hidden) { await cargarAvisos(false); pintarTodo(); } }, 5 * 60e3);
-  setInterval(() => { if (hoyISO() !== E.hoy) location.reload(); }, 60e3);
+  if (CONFIG.api) setInterval(() => { if (!document.hidden) refrescar(); }, 5 * 60e3);
+  const otroDia = () => { if (hoyISO() !== E.hoy) { location.reload(); return true; } return false; };
+  setInterval(otroDia, 60e3);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && !otroDia()) refrescar(); });
+  window.addEventListener("online", pintarCabecera); window.addEventListener("offline", pintarCabecera);
 }
+if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
 arrancar();
 if (CONFIG.api && !CONFIG.prueba) fetch(CONFIG.api.replace(/\/+$/, "") + "/visita", { method: "POST", keepalive: true }).catch(() => {});
 </script>

@@ -1,16 +1,18 @@
 {
+ "id": "/",
  "name": "¿Hay agua hoy? Lanzarote",
- "short_name": "Hay agua hoy",
+ "short_name": "Hay agua",
  "description": "Cortes de agua programados en Lanzarote y La Graciosa, pueblo a pueblo.",
  "lang": "es",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#f8f7f3",
- "theme_color": "#1b1b19",
+ "background_color": "#f2f2f7",
+ "theme_color": "#f2f2f7",
  "icons": [
-  {"src": "icono-192.png", "sizes": "192x192", "type": "image/png"},
-  {"src": "icono-512.png", "sizes": "512x512", "type": "image/png"},
-  {"src": "icono.svg", "sizes": "any", "type": "image/svg+xml"}
+  {"src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "icono-lleno-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+  {"src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
  ]
 }
