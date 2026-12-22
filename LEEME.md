@@ -12,9 +12,13 @@ Página que enseña los cortes de agua programados en Lanzarote y La Graciosa, p
 | `datos/costa.json` | El contorno de Lanzarote y La Graciosa, trazado sobre la ortofoto de GRAFCAN. |
 | `datos/isla.json` | Las cifras de «El agua de la isla», cada una con su fuente. |
 | `manifest.webmanifest`, `icono*.png`, `icono.svg` | Permiten añadir la página a la pantalla de inicio del móvil como si fuera una app. |
+| `idiomas.html` | Versión corta en inglés, alemán y francés. |
+| `cuadro.html` | El cuadro con los cortes de hoy que otras webs pueden poner en su página. |
+| `datos/suscripcion/` | Un calendario por pueblo, para apuntarse desde el móvil. Se crean solos después de cada lectura. |
 | `sw.js` | Guarda en el móvil una copia de la página y del último calendario, para poder abrirla sin cobertura. |
 | `compartir.png` | La imagen que sale al pasar el enlace por WhatsApp o redes. |
 | `herramientas/actualizar_calendario.py` | Lee el calendario de la web oficial y actualiza `datos/`. |
+| `herramientas/suscripcion.py` | Crea los calendarios de `datos/suscripcion/`. Lo llama el lector. |
 | `herramientas/importar_pdf.py` | Carga el PDF mensual del calendario oficial. |
 | `.github/workflows/actualizar.yml` | Hace que GitHub ejecute el lector de la web dos veces al día. |
 

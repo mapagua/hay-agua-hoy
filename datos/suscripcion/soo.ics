@@ -1,0 +1,369 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hay agua hoy//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cortes de agua: Soo
+X-WR-TIMEZONE:Atlantic/Canary
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-07-17-0000-soo@hayaguahoy.com
+DTSTAMP:20260717T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-24-0000-soo@hayaguahoy.com
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-31-0000-soo@hayaguahoy.com
+DTSTAMP:20260731T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-07-0000-soo@hayaguahoy.com
+DTSTAMP:20260807T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-14-0000-soo@hayaguahoy.com
+DTSTAMP:20260814T000000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-21-0000-soo@hayaguahoy.com
+DTSTAMP:20260821T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-28-0000-soo@hayaguahoy.com
+DTSTAMP:20260828T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-04-0000-soo@hayaguahoy.com
+DTSTAMP:20260904T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-11-0000-soo@hayaguahoy.com
+DTSTAMP:20260911T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-18-0000-soo@hayaguahoy.com
+DTSTAMP:20260918T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-25-0000-soo@hayaguahoy.com
+DTSTAMP:20260925T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-02-0000-soo@hayaguahoy.com
+DTSTAMP:20261002T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-09-0000-soo@hayaguahoy.com
+DTSTAMP:20261009T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-16-0000-soo@hayaguahoy.com
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-23-0000-soo@hayaguahoy.com
+DTSTAMP:20261023T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-30-0000-soo@hayaguahoy.com
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-06-0000-soo@hayaguahoy.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-13-0000-soo@hayaguahoy.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-20-0000-soo@hayaguahoy.com
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-0000-soo@hayaguahoy.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-0000-soo@hayaguahoy.com
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-0000-soo@hayaguahoy.com
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-0000-soo@hayaguahoy.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-0000-soo@hayaguahoy.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Corte de agua en Soo\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

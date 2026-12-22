@@ -1,0 +1,369 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hay agua hoy//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cortes de agua: Los Valles
+X-WR-TIMEZONE:Atlantic/Canary
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-07-16-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260716T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-23-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260723T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-30-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260730T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-06-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260806T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-13-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260813T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-20-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260820T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-27-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-03-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260903T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-10-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260910T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-17-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260917T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-24-0000-los-valles@hayaguahoy.com
+DTSTAMP:20260924T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-01-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261001T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-08-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261008T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-15-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261015T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-22-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261022T000000Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-29-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-05-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-12-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-19-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-26-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-0000-los-valles@hayaguahoy.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Corte de agua en Los Valles\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

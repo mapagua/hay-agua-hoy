@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Planned water cuts in Lanzarote and La Graciosa, village by village. Geplante Wasserabschaltungen. Coupures d'eau programmées.">
+<title>Water cuts in Lanzarote</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<style>
+/* Versión corta en inglés, alemán y francés. Los textos están en T, al principio del código. */
+:root { --cal: #f2f2f7; --papel: #fff; --tinta: #1c1c1e; --ceniza: #5c5c63; --linea: #dcdce1; --puerta: #0a5fd1; --corte: #c41230; --agua: #1e6ef4; }
+* { box-sizing: border-box; }
+html { font-size: 106.25%; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cal); color: var(--tinta); font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.ancho { max-width: 760px; margin: 0 auto; padding: 0 16px 48px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 12px; }
+nav a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 10px; font-weight: 600; text-decoration: none; }
+nav a[aria-current] { background: var(--papel); color: var(--tinta); }
+h1 { font-size: clamp(2rem, 8vw, 2.8rem); line-height: 1.1; margin: 16px 0 6px; text-wrap: balance; }
+h2 { font-size: 1.5rem; line-height: 1.2; margin: 34px 0 10px; }
+p { margin: 0 0 10px; max-width: 65ch; }
+a { color: var(--puerta); }
+label { display: block; font-weight: 600; margin: 18px 0 6px; }
+select { font: inherit; color: inherit; width: 100%; max-width: 440px; min-height: 50px; padding: 12px; border: 1px solid #c7c7cc; border-radius: 12px; background: var(--papel); }
+.caja { background: var(--papel); border-radius: 14px; padding: 16px 18px; margin-top: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.06); }
+.caja p:last-child { margin: 0; }
+.titular { font-size: 1.35rem; line-height: 1.25; font-weight: 700; }
+.hay .titular { color: var(--corte); }
+.mudo { color: var(--ceniza); font-size: .9rem; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { border-top: 1px solid var(--linea); padding: 9px 0; }
+li:first-child { border: 0; }
+li strong { display: block; }
+.puntos li { border: 0; padding: 4px 0 4px 18px; position: relative; }
+.puntos li::before { content: ""; position: absolute; left: 0; top: 14px; width: 8px; height: 8px; border-radius: 50%; background: var(--agua); }
+:focus-visible { outline: 3px solid var(--puerta); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="ancho">
+  <nav id="idiomas" aria-label="Language"></nav>
+  <main id="pagina" aria-live="polite"></main>
+</div>
+<noscript><p class="ancho">This page needs JavaScript. Official calendar: aguasdelanzaroteylagraciosa.com</p></noscript>
+<script>
+"use strict";
+const FUENTE = "https://aguasdelanzaroteylagraciosa.com/suspensiones-programadas-del-suministro/";
+const T = {
+  en: { lugar: "en-GB", nombre: "English", titulo: "Is there water today?", lema: "Planned water cuts in Lanzarote and La Graciosa, village by village.",
+    elige: "Choose your village", opcion: "Select a village", hoy: (p) => `Planned water cut in ${p} today`, noHoy: (p) => `No planned water cut in ${p} today`, falta: "This month's calendar has not been loaded yet",
+    ayer: (f) => `A cut that started yesterday ends today at ${f}.`, horas: "Time", todo: "all day", franja: (a, b, s) => `from ${a} to ${b}${s ? " the next day" : ""}`, proximos: "Next cuts", ninguno: (m) => `No more cuts planned for this village in the calendar, which currently runs to the end of ${m}.`,
+    averia: "Breakdowns and last-minute cuts are not in the calendar.", semana: "The next seven days", nada: "No planned cuts", sinMes: "Calendar not loaded yet",
+    haz: "What to do before a cut", consejos: ["Store some water for drinking, cooking and the toilet.", "Many homes have a roof or underground tank. Ask your host or landlord whether yours does and how full it is.", "Turn off taps before you go out, so nothing overflows when the water returns.", "No water and no planned cut? Call the 24-hour breakdown line: 900 504 400."],
+    queja: "Making a complaint", quejaTxt: ["Write first to the water company at", "Keep a copy. If they do not reply within 15 working days, or the reply does not help, you can file a free official complaint form (hoja de reclamaciones).", "Official information, in Spanish"],
+    leido: (f) => `Official calendar read on ${f}. It may change.`, fuente: "Official calendar", indep: "Independent page, not run by the water company. No cookies. Your village is saved only on this device.", completa: "Full version in Spanish, with map and neighbour reports", error: "The calendar could not be loaded. Please try again later." },
+  de: { lugar: "de-DE", nombre: "Deutsch", titulo: "Gibt es heute Wasser?", lema: "Geplante Wasserabschaltungen auf Lanzarote und La Graciosa, Ort für Ort.",
+    elige: "Ort auswählen", opcion: "Bitte einen Ort wählen", hoy: (p) => `Heute geplante Wasserabschaltung in ${p}`, noHoy: (p) => `Heute keine geplante Abschaltung in ${p}`, falta: "Der Kalender für diesen Monat ist noch nicht geladen",
+    ayer: (f) => `Eine Abschaltung von gestern endet heute um ${f} Uhr.`, horas: "Zeit", todo: "ganztägig", franja: (a, b, s) => `von ${a} bis ${b} Uhr${s ? " am nächsten Tag" : ""}`, proximos: "Nächste Abschaltungen", ninguno: (m) => `Für diesen Ort stehen keine weiteren Abschaltungen im Kalender. Er reicht derzeit bis Ende ${m}.`,
+    averia: "Störungen und kurzfristige Abschaltungen stehen nicht im Kalender.", semana: "Die nächsten sieben Tage", nada: "Keine geplanten Abschaltungen", sinMes: "Kalender noch nicht geladen",
+    haz: "Vor einer Abschaltung", consejos: ["Etwas Wasser zum Trinken, Kochen und für die Toilette bereitstellen.", "Viele Häuser haben einen Wassertank auf dem Dach oder unter der Erde. Fragen Sie Ihren Vermieter, ob es einen gibt und wie voll er ist.", "Wasserhähne zudrehen, bevor Sie das Haus verlassen, damit nichts überläuft, wenn das Wasser zurückkommt.", "Kein Wasser, aber keine Abschaltung geplant? Störungsdienst rund um die Uhr: 900 504 400."],
+    queja: "Sich beschweren", quejaTxt: ["Schreiben Sie zuerst an den Wasserversorger:", "Bewahren Sie eine Kopie auf. Kommt innerhalb von 15 Werktagen (ohne Samstage) keine oder keine zufriedenstellende Antwort, können Sie kostenlos ein amtliches Beschwerdeformular (hoja de reclamaciones) einreichen.", "Amtliche Informationen auf Spanisch"],
+    leido: (f) => `Offizieller Kalender, abgerufen am ${f}. Änderungen möglich.`, fuente: "Offizieller Kalender", indep: "Unabhängige Seite, nicht vom Wasserversorger betrieben. Keine Cookies. Ihr Ort wird nur auf diesem Gerät gespeichert.", completa: "Vollständige Version auf Spanisch, mit Karte und Meldungen aus der Nachbarschaft", error: "Der Kalender konnte nicht geladen werden. Bitte versuchen Sie es später erneut." },
+  fr: { lugar: "fr-FR", nombre: "Français", titulo: "Y a-t-il de l’eau aujourd’hui ?", lema: "Les coupures d’eau programmées à Lanzarote et à La Graciosa, village par village.",
+    elige: "Choisissez votre village", opcion: "Sélectionnez un village", hoy: (p) => `Coupure d’eau programmée aujourd’hui : ${p}`, noHoy: (p) => `Pas de coupure programmée aujourd’hui : ${p}`, falta: "Le calendrier de ce mois n’est pas encore chargé",
+    ayer: (f) => `Une coupure commencée hier se termine aujourd’hui à ${f}.`, horas: "Horaire", todo: "toute la journée", franja: (a, b, s) => `de ${a} à ${b}${s ? " le lendemain" : ""}`, proximos: "Prochaines coupures", ninguno: (m) => `Aucune autre coupure prévue pour ce village dans le calendrier, qui va pour l’instant jusqu’à fin ${m}.`,
+    averia: "Les pannes et les coupures de dernière minute ne figurent pas dans le calendrier.", semana: "Les sept prochains jours", nada: "Aucune coupure programmée", sinMes: "Calendrier pas encore chargé",
+    haz: "Avant une coupure", consejos: ["Gardez un peu d’eau pour boire, cuisiner et pour les toilettes.", "Beaucoup de maisons ont une citerne sur le toit ou enterrée. Demandez à votre hôte ou propriétaire s’il y en a une et si elle est pleine.", "Fermez les robinets avant de sortir, pour éviter un débordement au retour de l’eau.", "Pas d’eau et aucune coupure prévue ? Service des pannes, 24 h sur 24 : 900 504 400."],
+    queja: "Faire une réclamation", quejaTxt: ["Écrivez d’abord au service des eaux :", "Gardez une copie. Sans réponse sous 15 jours ouvrables (hors samedis), ou si la réponse ne convient pas, vous pouvez déposer gratuitement une feuille de réclamation officielle (hoja de reclamaciones).", "Informations officielles, en espagnol"],
+    leido: (f) => `Calendrier officiel consulté le ${f}. Il peut changer.`, fuente: "Calendrier officiel", indep: "Page indépendante, sans lien avec le service des eaux. Pas de cookies. Votre village est enregistré uniquement sur cet appareil.", completa: "Version complète en espagnol, avec carte et signalements des voisins", error: "Le calendrier n’a pas pu être chargé. Réessayez plus tard." }
+};
+const $ = (id) => document.getElementById(id);
+function h(tag, attrs, ...hijos) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) if (v != null && v !== false) el.setAttribute(k, v);
+  el.append(...hijos.flat().filter((x) => x != null));
+  return el;
+}
+const hoyISO = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Atlantic/Canary", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+const aFecha = (iso) => new Date(iso + "T00:00:00Z");
+const sumar = (iso, n) => { const d = aFecha(iso); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+// El pueblo se guarda con el mismo nombre que en la página principal, así vale para las dos.
+const recordar = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+let cal = null, locs = [], pueblo = "", fallo = false, dia = "";
+const idioma = () => T[location.hash.slice(1)] ? location.hash.slice(1) : T[(navigator.language || "").slice(0, 2)] ? navigator.language.slice(0, 2) : "en";
+
+function pintar() {
+  const id = idioma(), t = T[id], hoy = dia = hoyISO();
+  const fecha = (iso, op) => new Intl.DateTimeFormat(t.lugar, { timeZone: "UTC", ...op }).format(aFecha(iso)), largo = (iso) => fecha(iso, { weekday: "long", day: "numeric", month: "long" });
+  const franja = (c) => c.inicio === "00:00" && c.fin === "23:59" ? t.todo : t.franja(c.inicio, c.fin, c.fin < c.inicio);
+  document.documentElement.lang = id; document.title = t.titulo + " · Lanzarote";
+  $("idiomas").replaceChildren(h("a", { href: "./", lang: "es", hreflang: "es" }, "Español"), ...Object.keys(T).map((k) => h("a", { href: "#" + k, lang: k, hreflang: k, "aria-current": k === id ? "page" : null }, T[k].nombre)));
+  const pag = $("pagina");
+  pag.replaceChildren(h("h1", {}, t.titulo), h("p", {}, t.lema), h("p", { class: "mudo" }, largo(hoy)));
+  if (fallo) pag.append(h("div", { class: "caja" }, h("p", { class: "titular" }, t.error), h("p", {}, h("a", { href: FUENTE, rel: "noopener noreferrer" }, t.fuente))));
+  if (cal) {
+    const nombre = new Map(locs.map((l) => [l.id, l.nombre])), meses = new Set(cal.cortes.map((c) => c.fecha.slice(0, 7))), hay = (f) => meses.has(f.slice(0, 7));
+    const orden = (a, b) => a.localeCompare(b, "es"), sel = h("select", { id: "pueblo" }, h("option", { value: "" }, t.opcion)), grupos = new Map();
+    for (const l of locs) { if (!grupos.has(l.municipio)) grupos.set(l.municipio, []); grupos.get(l.municipio).push(l); }
+    for (const m of [...grupos.keys()].sort(orden)) sel.append(h("optgroup", { label: m }, grupos.get(m).sort((a, b) => orden(a.nombre, b.nombre)).map((l) => h("option", { value: l.id }, l.nombre))));
+    sel.value = pueblo;
+    sel.addEventListener("change", () => { pueblo = sel.value; recordar("pueblo", pueblo); pintar(); $("pueblo").focus(); });
+    pag.append(h("label", { for: "pueblo" }, t.elige), sel);
+    if (pueblo) {
+      const suyos = cal.cortes.filter((c) => c.localidad === pueblo), deHoy = suyos.filter((c) => c.fecha === hoy), sigue = suyos.find((c) => c.fecha === sumar(hoy, -1) && c.fin < c.inicio), luego = suyos.filter((c) => c.fecha > hoy);
+      const n = nombre.get(pueblo), caja = h("div", { class: "caja" + (deHoy.length || sigue ? " hay" : "") });
+      caja.append(h("p", { class: "titular" }, deHoy.length || sigue ? t.hoy(n) : hay(hoy) ? t.noHoy(n) : t.falta));
+      if (sigue) caja.append(h("p", {}, t.ayer(sigue.fin)));
+      if (deHoy.length) caja.append(h("p", {}, `${t.horas}: ${deHoy.map(franja).join(", ")}.`));
+      if (luego.length) caja.append(h("p", {}, h("strong", {}, t.proximos)), h("ul", {}, luego.slice(0, 6).map((c) => h("li", {}, `${largo(c.fecha)}, ${franja(c)}`))));
+      else if (hay(hoy)) caja.append(h("p", {}, t.ninguno(fecha([...meses].sort().pop() + "-01", { month: "long" }))));
+      caja.append(h("p", { class: "mudo" }, t.averia));
+      pag.append(caja);
+    }
+    const lista = h("ul", {});
+    for (let i = 0; i < 7; i++) {
+      const f = sumar(hoy, i), de = cal.cortes.filter((c) => c.fecha === f).map((c) => nombre.get(c.localidad) + (franja(c) === t.todo ? "" : ` (${franja(c)})`)).sort(orden);
+      lista.append(h("li", {}, h("strong", {}, largo(f)), de.length ? de.join(", ") : hay(f) ? t.nada : t.sinMes));
+    }
+    pag.append(h("h2", {}, t.semana), h("div", { class: "caja" }, lista));
+  }
+  pag.append(h("h2", {}, t.haz), h("ul", { class: "puntos" }, t.consejos.map((x) => h("li", {}, x))),
+    h("h2", {}, t.queja), h("p", {}, t.quejaTxt[0] + " ", h("a", { href: "mailto:clientes@aguasdelanzaroteylagraciosa.com" }, "clientes@aguasdelanzaroteylagraciosa.com"), "."), h("p", {}, t.quejaTxt[1]),
+    h("p", {}, h("a", { href: "https://sede.gobiernodecanarias.org/sede/movil/tramites/6488?param=2486", rel: "noopener noreferrer" }, t.quejaTxt[2])),
+    h("p", { class: "mudo", style: "margin-top:34px" }, cal ? t.leido(new Intl.DateTimeFormat(t.lugar, { day: "numeric", month: "long", year: "numeric", timeZone: "Atlantic/Canary" }).format(new Date(cal.leido))) + " " : "", h("a", { href: FUENTE, rel: "noopener noreferrer" }, t.fuente), "."),
+    h("p", { class: "mudo" }, t.indep), h("p", {}, h("a", { href: "./" }, t.completa)));
+}
+async function cargar() {
+  try {
+    const leer = (u) => fetch(u, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+    const [c, l] = await Promise.all([leer("datos/calendario.json"), leer("datos/localidades.json")]);
+    c.cortes.sort((a, b) => (a.fecha + a.inicio).localeCompare(b.fecha + b.inicio));
+    cal = c; locs = l.localidades; pueblo = locs.some((x) => x.id === recordar("pueblo")) ? recordar("pueblo") : "";
+  } catch (e) { fallo = true; }
+  pintar();
+}
+window.addEventListener("hashchange", pintar);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && dia && hoyISO() !== dia) location.reload(); });
+cargar();
+</script>
+</body>
+</html>

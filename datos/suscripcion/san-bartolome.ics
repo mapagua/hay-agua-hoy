@@ -1,0 +1,369 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hay agua hoy//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cortes de agua: San Bartolomé
+X-WR-TIMEZONE:Atlantic/Canary
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-07-21-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260721T000000Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-28-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260728T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-04-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-11-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260811T000000Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-18-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260818T000000Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-25-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260825T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-01-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260901T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-08-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260908T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-15-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260915T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-22-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260922T000000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-29-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20260929T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-06-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261006T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-13-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261013T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-20-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-27-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-03-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-10-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-17-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261117T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-24-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-0000-san-bartolome@hayaguahoy.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Corte de agua en San Bartolomé\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

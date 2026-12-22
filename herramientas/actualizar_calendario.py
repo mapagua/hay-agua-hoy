@@ -260,6 +260,12 @@ def main():
         Path(a.localidades).write_text(json.dumps(catalogo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print("Localidades nuevas, sin punto en el mapa hasta que se les pongan coordenadas: " + ", ".join(sorted(set(nuevas))))
     print(f"{len(cortes)} cortes leídos; {len(todos)} en el registro.")
+    if salida.resolve() == F_CALENDARIO:
+        try:  # si esto falla, el calendario ya está guardado y la web sigue bien
+            import suscripcion
+            print(f"{suscripcion.crear()} calendarios de suscripción cambiados.")
+        except Exception as e:
+            print(f"Aviso: no se han podido crear los calendarios de suscripción ({e}).", file=sys.stderr)
 
 
 if __name__ == "__main__":

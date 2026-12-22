@@ -1,0 +1,369 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hay agua hoy//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cortes de agua: Conil
+X-WR-TIMEZONE:Atlantic/Canary
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-07-20-0000-conil@hayaguahoy.com
+DTSTAMP:20260720T000000Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-27-0000-conil@hayaguahoy.com
+DTSTAMP:20260727T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-03-0000-conil@hayaguahoy.com
+DTSTAMP:20260803T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-10-0000-conil@hayaguahoy.com
+DTSTAMP:20260810T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-17-0000-conil@hayaguahoy.com
+DTSTAMP:20260817T000000Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-24-0000-conil@hayaguahoy.com
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-31-0000-conil@hayaguahoy.com
+DTSTAMP:20260831T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-0000-conil@hayaguahoy.com
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-0000-conil@hayaguahoy.com
+DTSTAMP:20260914T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-21-0000-conil@hayaguahoy.com
+DTSTAMP:20260921T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-28-0000-conil@hayaguahoy.com
+DTSTAMP:20260928T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-05-0000-conil@hayaguahoy.com
+DTSTAMP:20261005T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12-0000-conil@hayaguahoy.com
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19-0000-conil@hayaguahoy.com
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-26-0000-conil@hayaguahoy.com
+DTSTAMP:20261026T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-02-0000-conil@hayaguahoy.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-09-0000-conil@hayaguahoy.com
+DTSTAMP:20261109T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-16-0000-conil@hayaguahoy.com
+DTSTAMP:20261116T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-23-0000-conil@hayaguahoy.com
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-0000-conil@hayaguahoy.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-0000-conil@hayaguahoy.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-0000-conil@hayaguahoy.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-0000-conil@hayaguahoy.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-0000-conil@hayaguahoy.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Corte de agua en Conil\, todo el día
+DESCRIPTION:Corte programado en el calendario oficial. Puede cambiar. Mí
+ ralo en hayaguahoy.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana hay corte de agua
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

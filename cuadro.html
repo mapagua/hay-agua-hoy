@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Cortes de agua de hoy</title>
+<style>
+/* Cuadro para poner en otras webs. No guarda nada ni cuenta visitas. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #1c1c1e; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+main { border: 1px solid #dcdce1; border-radius: 14px; padding: 16px; min-height: 100vh; display: flex; flex-direction: column; gap: 8px; }
+h1 { font-size: 21px; line-height: 1.2; margin: 0; }
+p { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { border-top: 1px solid #dcdce1; padding: 8px 0; }
+li strong { display: block; }
+a { color: #0a5fd1; font-weight: 600; }
+.mudo { color: #5c5c63; font-size: 14px; }
+.pie { margin-top: auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cortes de agua programados para hoy</h1>
+  <p class="mudo" id="fecha"></p>
+  <div id="lista" aria-live="polite"><p>Cargando…</p></div>
+  <p class="mudo pie" id="nota"></p>
+  <p><a href="https://hayaguahoy.com/" target="_blank" rel="noopener">Ver tu pueblo en hayaguahoy.com</a></p>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const hoy = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Atlantic/Canary", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+const largo = new Intl.DateTimeFormat("es-ES", { weekday: "long", day: "numeric", month: "long", timeZone: "Atlantic/Canary" });
+const p = (t) => { const x = document.createElement("p"); x.textContent = t; return x; };
+let dia = "";
+async function pintar() {
+  dia = hoy();
+  $("fecha").textContent = "Lanzarote y La Graciosa, " + largo.format(new Date());
+  try {
+    const leer = (u) => fetch(u, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+    const [cal, cat] = await Promise.all([leer("datos/calendario.json"), leer("datos/localidades.json")]);
+    const nombres = new Map(cat.localidades.map((l) => [l.id, l.nombre])), grupos = new Map();
+    const horas = (c) => c.inicio === "00:00" && c.fin === "23:59" ? "" : ` (de ${c.inicio} a ${c.fin}${c.fin < c.inicio ? " del día siguiente" : ""})`;
+    for (const c of cal.cortes.filter((x) => x.fecha === dia)) { if (!grupos.has(c.municipio)) grupos.set(c.municipio, []); grupos.get(c.municipio).push((nombres.get(c.localidad) || c.localidad) + horas(c)); }
+    if (!cal.cortes.some((c) => c.fecha.slice(0, 7) === dia.slice(0, 7))) $("lista").replaceChildren(p("El calendario de este mes todavía no está cargado."));
+    else if (!grupos.size) $("lista").replaceChildren(p("Hoy no hay cortes programados."));
+    else {
+      const ul = document.createElement("ul");
+      for (const [mun, pueblos] of [...grupos].sort((a, b) => a[0].localeCompare(b[0], "es"))) {
+        const li = document.createElement("li"), t = document.createElement("strong");
+        t.textContent = mun; li.append(t, pueblos.sort((a, b) => a.localeCompare(b, "es")).join(", ")); ul.append(li);
+      }
+      $("lista").replaceChildren(ul);
+    }
+    const leido = new Date(cal.leido);
+    $("nota").textContent = `Calendario oficial leído el ${new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "long", timeZone: "Atlantic/Canary" }).format(leido)}. Las averías no aparecen.` + (Date.now() - leido > 3 * 86400e3 ? " Puede estar desfasado." : "");
+  } catch (e) { $("lista").replaceChildren(p("No se han podido cargar los cortes. Prueba más tarde.")); }
+}
+pintar();
+setInterval(pintar, 60 * 60e3);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && hoy() !== dia) pintar(); });
+</script>
+</body>
+</html>

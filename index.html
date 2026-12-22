@@ -149,6 +149,25 @@ select { padding: 12px 12px; border: 1px solid #c7c7cc; border-radius: 12px; bac
 .plegable > ul { padding-bottom: 14px; }
 main > .metodo + .metodo { margin-top: -34px; }
 
+/* Azotea, reclamar e historial */
+.idiomas { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.idiomas a { min-height: 44px; display: inline-flex; align-items: center; }
+.caja { padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.caja h3 { font-size: 1.2rem; line-height: 1.25; }
+.caja input, .caja textarea { font: inherit; color: inherit; width: 100%; padding: 12px; border: 1px solid #c7c7cc; border-radius: 12px; background: var(--papel); min-height: 50px; }
+.resultado { font-weight: 700; font-size: 1.15rem; line-height: 1.3; }
+.pasos-reclamar { margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 12px; max-width: 70ch; }
+.historial { list-style: none; margin: 0; padding: 14px 16px; background: var(--papel); border-radius: var(--radio); box-shadow: var(--sombra); }
+.historial li { display: grid; grid-template-columns: minmax(0, 9.5em) minmax(0, 1fr) 2.2em; gap: 10px; align-items: center; padding: 3px 0; font-size: 0.92rem; line-height: 1.25; }
+.historial svg { display: block; width: 100%; height: 18px; background: var(--cal); border-radius: 3px; }
+.historial .num { text-align: right; }
+.historial .eje svg { visibility: hidden; height: 0; }
+.contador { font-size: clamp(1.7rem, 7.6vw, 3.2rem) !important; line-height: 1.1; overflow-wrap: anywhere; }
+.pasos-reclamar a { overflow-wrap: anywhere; }
+.eje-fechas { white-space: nowrap; display: flex; justify-content: space-between; color: var(--ceniza); font-size: 0.85rem; }
+.codigo { display: block; background: var(--cal); padding: 12px; border-radius: 10px; font: 0.85rem/1.5 ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .historial li { grid-template-columns: minmax(0, 7em) minmax(0, 1fr) 1.9em; } }
+
 /* Mapa */
 .mapa-marco { background: var(--papel); border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden; display: flex; flex-direction: column; }
 .mapa-cabecera { display: flex; flex-direction: column; gap: 10px; padding: 12px; border-bottom: 1px solid var(--linea); }
@@ -327,6 +346,7 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
   </div>
 </header>
 <p class="ancho independiente">Página independiente, sin relación con el servicio de aguas. Los cortes programados salen de su <a id="enlace-fuente-arriba" rel="noopener noreferrer">calendario oficial</a>.</p>
+<p class="ancho idiomas"><a href="idiomas.html#en" lang="en" hreflang="en">English</a><a href="idiomas.html#de" lang="de" hreflang="de">Deutsch</a><a href="idiomas.html#fr" lang="fr" hreflang="fr">Français</a></p>
 
 <nav class="atajos" aria-label="Secciones">
   <div class="ancho">
@@ -334,6 +354,7 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
     <a href="#s-mapa">Mapa</a>
     <a href="#s-semana">Semana</a>
     <a href="#s-mes">El mes</a>
+    <a href="#s-reclamar">Reclamar</a>
     <a href="#s-isla">La isla</a>
     <a href="#s-contacto">Contacto</a>
   </div>
@@ -442,16 +463,53 @@ footer .ancho { padding-top: 16px; padding-bottom: 80px; display: flex; flex-dir
     <p class="mudo" id="fuera-cal" style="margin-top:16px;max-width:75ch"></p>
     <h3 class="subtitulo" id="t-meses"></h3>
     <ul class="barras" id="meses" aria-labelledby="t-meses"></ul>
+    <h3 class="subtitulo" id="t-historial">Todos los cortes, pueblo a pueblo</h3>
+    <p class="bajada" id="historial-bajada"></p>
+    <ul class="historial" id="historial" aria-labelledby="t-historial"></ul>
+  </section>
+
+  <section id="s-reclamar" tabindex="-1" aria-labelledby="t-reclamar">
+    <h2 id="t-reclamar">Cómo reclamar</h2>
+    <p class="bajada">Es gratis y no hace falta abogado. Lo importante es hacerlo por escrito y guardar una prueba.</p>
+    <ol class="pasos-reclamar">
+      <li><strong>Reclama al servicio de aguas.</strong> Por correo a <a href="mailto:clientes@aguasdelanzaroteylagraciosa.com">clientes@aguasdelanzaroteylagraciosa.com</a> o en su <a href="https://oficina.aguasdelanzaroteylagraciosa.com/" rel="noopener noreferrer">oficina virtual</a>. Para preguntar, <a href="tel:+34928814400">928 81 44 00</a>. Guarda el correo enviado o el número de registro.</li>
+      <li><strong>Espera la respuesta.</strong> Tienen 15 días hábiles, unas tres semanas, salvo que una norma fije otro plazo.</li>
+      <li><strong>Si no contestan o no te convence, pon una hoja de reclamaciones.</strong> Se presenta en la oficina de consumo de tu municipio o de la isla, o por internet. Lleva una factura, tu primera reclamación y la respuesta, si la hubo. Está explicado en el <a href="https://sede.gobiernodecanarias.org/sede/movil/tramites/6488?param=2486" rel="noopener noreferrer">trámite del Gobierno de Canarias</a>.</li>
+    </ol>
+    <div class="tarjeta caja" style="margin-top:18px;max-width:760px">
+      <h3>Te ayudamos a escribirla</h3>
+      <p>Marca lo que te ha pasado. El texto se escribe en tu aparato y no se nos envía. Cópialo y añade tus datos en el correo, no aquí.</p>
+      <div class="campo"><label for="rec-motivo">¿Qué ha pasado?</label><select id="rec-motivo"><option value="aviso">Me quedé sin agua y no estaba en el calendario</option><option value="mas">El corte duró más de lo anunciado</option><option value="muchos">Hay cortes programados muy a menudo</option><option value="presion">Llega con muy poca presión</option></select></div>
+      <div class="campo"><label for="rec-dia">¿Qué día empezó?</label><input id="rec-dia" type="date"></div>
+      <div class="campo" style="max-width:none"><label for="rec-texto">Tu reclamación</label><textarea id="rec-texto" rows="13"></textarea></div>
+      <div class="acciones"><button type="button" class="boton chico" id="rec-copiar">Copiar el texto</button></div>
+      <p class="pequeno" role="status" id="rec-estado"></p>
+    </div>
+    <p class="mudo pequeno" style="margin-top:12px;max-width:70ch">Información general, no asesoramiento legal. Avería urgente en la calle o en casa: <a href="tel:+34900504400">900 504 400</a>, a cualquier hora. Consultado el 22 de diciembre de 2026.</p>
   </section>
 
   <section id="s-isla" tabindex="-1" aria-labelledby="t-isla">
     <h2 id="t-isla">El agua de la isla</h2>
     <div id="isla"><p class="mudo">Cargando datos…</p></div>
+    <details class="plegable" style="margin-top:20px"><summary><h2>¿Cuánta lluvia cae en tu azotea?</h2></summary>
+      <div class="caja" style="padding:4px 0 16px">
+        <div class="campo"><label for="llu-metros">Metros cuadrados de azotea</label><input id="llu-metros" type="number" inputmode="numeric" min="0" value="80"></div>
+        <div class="campo"><label for="llu-mm">Lluvia en un año (milímetros)</label><input id="llu-mm" type="number" inputmode="numeric" min="0" value="111"></div>
+        <div id="llu-resultado" aria-live="polite"></div>
+        <p class="mudo pequeno">Un milímetro de lluvia es un litro por metro cuadrado. Los 111 mm son la media anual del aeropuerto de Lanzarote entre 1981 y 2010 (<a href="https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C029O&k=can" rel="noopener noreferrer">AEMET</a>); en tu pueblo puede llover más o menos. Descontamos un 20&nbsp;% por lo que se evapora o se escapa, que es una suposición. Sirve para regar o limpiar, no para beber sin tratarla.</p>
+      </div>
+    </details>
   </section>
 
   <section id="s-contacto" class="contacto" tabindex="-1" aria-labelledby="t-contacto">
     <h2 id="t-contacto">Contacto</h2>
     <div id="contacto"></div>
+    <details class="plegable" style="margin-top:20px"><summary><h2>Pon los cortes de hoy en tu web</h2></summary>
+      <p style="max-width:65ch">Para periódicos, ayuntamientos, asociaciones o comercios. Copia este código en tu página y se verá un cuadro que se actualiza solo. Es gratis y no pone cookies.</p>
+      <code class="codigo" id="cuadro-codigo"></code>
+      <div class="acciones" style="padding:12px 0"><button type="button" class="boton chico" id="cuadro-copiar">Copiar el código</button> <a class="boton chico" href="cuadro.html" style="text-decoration:none">Ver cómo queda</a></div>
+      <p class="pequeno" role="status" id="cuadro-estado"></p>
+    </details>
   </section>
 
   <section class="metodo" aria-labelledby="t-metodo">
@@ -706,7 +764,8 @@ function elegirPueblo(id) {
   E.pueblo = id; $("pueblo").value = id; recordar("pueblo", id);
   if (location.hash) history.replaceState(null, "", location.pathname + location.search);
   $("estado-envio").textContent = ""; ocultarPaso2();
-  pintarTodo();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  pintarTodo(); pintarReclamacion();
 }
 
 function pintarPueblo() {
@@ -761,7 +820,10 @@ function pintarPueblo() {
   const comp = h("button", { type: "button", class: "boton chico" }, "Compartir");
   comp.addEventListener("click", async () => { estadoAccion.textContent = await compartir(E.pueblo, hoy.concat(sigue), proximo); });
   acciones.append(comp);
+  const boton = (texto, alPulsar) => { const b = h("button", { type: "button", class: "boton chico" }, texto); b.addEventListener("click", () => alPulsar(b)); acciones.append(b); };
+  if ("speechSynthesis" in window) boton("Escuchar", (b) => escuchar(b, lineas.filter((x) => x.tagName === "P" && !x.classList.contains("pequeno")).map((x) => x.textContent).join(" "), estadoAccion));
   lineas.push(acciones, estadoAccion);
+  if (todos.length) lineas.push(cajaSuscripcion(E.pueblo));
   caja.append(h("div", { class: "respuesta " + (hoy.length || sigue.length ? "hay-corte" : hayHoy ? "sin-corte" : "sin-datos") }, lineas));
 
   avisar.hidden = !avisosActivos();
@@ -802,6 +864,77 @@ function descargarCalendario(id, cortes) {
   const a = h("a", { href: url, download: `cortes-agua-${id}.ics`, hidden: true });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 60e3);
+}
+
+// Calendario al que la persona se apunta una vez: los archivos los crea el lector en datos/suscripcion/.
+function cajaSuscripcion(id) {
+  const url = new URL(`datos/suscripcion/${encodeURIComponent(id)}.ics`, location.href).href, estado = h("p", { class: "pequeno", role: "status" });
+  const copiar = h("button", { type: "button", class: "boton chico" }, "Copiar la dirección");
+  copiar.addEventListener("click", async () => { estado.textContent = await copiarTexto(url) ? "Copiada." : "Copia esta dirección: " + url; });
+  return h("details", { class: "datos" }, h("summary", {}, "Que mi calendario se ponga al día solo"),
+    h("p", {}, "Te apuntas una vez y los cortes nuevos van entrando sin que hagas nada. Cada calendario decide cada cuánto se actualiza; algunos tardan un día o más."),
+    h("p", {}, h("strong", {}, "iPhone, iPad o Mac: "), h("a", { href: url.replace(/^https?:/, "webcal:") }, "apuntarme"), "."),
+    h("p", {}, h("strong", {}, "Android: "), "copia la dirección y, desde un ordenador, entra en Google Calendar, «Otros calendarios», «Desde URL», y pégala. Después sale también en el móvil. Google sabrá qué pueblo sigues."),
+    h("div", { class: "acciones" }, copiar), estado);
+}
+async function copiarTexto(texto) { try { await navigator.clipboard.writeText(texto); return true; } catch (e) { return false; } }
+
+/* ---------- Escuchar ---------- */
+function escuchar(boton, texto, estado) {
+  const voz = window.speechSynthesis;
+  if (voz.speaking) { voz.cancel(); return; }
+  const u = new SpeechSynthesisUtterance(texto);
+  u.lang = "es-ES"; u.rate = 0.9;
+  const esp = voz.getVoices().find((v) => /^es/i.test(v.lang) && v.localService); // mejor una voz del propio aparato
+  if (esp) u.voice = esp;
+  u.onstart = () => { boton.textContent = "Parar"; };
+  u.onend = () => { boton.textContent = "Escuchar"; };
+  u.onerror = (e) => { boton.textContent = "Escuchar"; if (e.error !== "canceled" && e.error !== "interrupted") estado.textContent = "Este aparato no puede leerlo en voz alta."; };
+  voz.speak(u);
+}
+
+/* ---------- Lluvia, reclamación y cuadro ---------- */
+function pintarLluvia() {
+  const litros = 0.8 * Math.max(0, Number($("llu-metros").value) || 0) * Math.max(0, Number($("llu-mm").value) || 0);
+  vaciar($("llu-resultado")).append(h("p", { class: "resultado" }, `Unos ${nf.format(litros)} litros al año`));
+}
+function pintarReclamacion() {
+  const donde = E.pueblo ? nombre(E.pueblo) : "[tu pueblo]", dia = $("rec-dia").value, fecha = /^\d{4}-\d{2}-\d{2}$/.test(dia) ? dia : "";
+  const cuando = fecha ? fLargoAnio.format(aFecha(fecha)).replace(",", "") : "[día]", suyos = E.pueblo && fecha ? cortesDe(E.pueblo, fecha) : [];
+  const ultimos = E.pueblo ? new Set((E.porPueblo.get(E.pueblo) || []).filter((c) => c.fecha <= E.hoy && c.fecha > sumar(E.hoy, -90)).map((c) => c.fecha)).size : 0;
+  const calendario = !E.pueblo || !fecha || !hayCalendario(fecha) ? "" : suyos.length ? ` El calendario oficial anunciaba ese día un corte ${franja(suyos[0])}.` : " Ese día no había ningún corte anunciado en el calendario oficial para mi localidad.";
+  const hechos = {
+    aviso: `El ${cuando} me quedé sin agua en ${donde}.${calendario} [Di si te avisaron de otra forma.]`,
+    mas: `El ${cuando} hubo un corte de agua en ${donde} que duró más de lo anunciado.${suyos.length ? calendario : ""} El agua volvió el [día y hora].`,
+    muchos: `En ${donde} hay cortes de agua programados con mucha frecuencia.${ultimos ? ` Según el calendario oficial, en los últimos 90 días ha habido ${plural(ultimos, "día", "días")} con corte.` : ""}`,
+    presion: `Desde el ${cuando} el agua llega a mi vivienda, en ${donde}, con muy poca presión.${suyos.length ? calendario : ""}`
+  }[$("rec-motivo").value];
+  $("rec-texto").value = `Asunto: reclamación por el suministro de agua en ${donde}\n\nNombre y apellidos: \nDirección del suministro: \nNúmero de contrato (está en la factura): \n\n${hechos}\n\nEsto me ha causado los siguientes problemas: [cuéntalos].\n\nPido que me expliquen por escrito qué ha pasado, qué van a hacer para que no se repita y si me corresponde algún descuento o compensación.\n\nPido también que me confirmen que han recibido esta reclamación y que me contesten dentro del plazo legal.\n\nFecha: ${fLargoAnio.format(aFecha(E.hoy))}`;
+  $("rec-estado").textContent = "";
+}
+function controlesNuevos() {
+  for (const id of ["llu-metros", "llu-mm"]) $(id).addEventListener("input", pintarLluvia);
+  for (const id of ["rec-motivo", "rec-dia"]) $(id).addEventListener("input", pintarReclamacion);
+  $("rec-dia").max = E.hoy;
+  $("rec-copiar").addEventListener("click", async () => { if (await copiarTexto($("rec-texto").value)) $("rec-estado").textContent = "Copiado. Pégalo en un correo y rellena tus datos."; else { $("rec-texto").select(); $("rec-estado").textContent = "El texto está seleccionado. Cópialo desde el menú."; } });
+  const codigo = '<iframe src="https://hayaguahoy.com/cuadro.html" title="Cortes de agua de hoy en Lanzarote y La Graciosa" width="100%" height="420" style="border:0;max-width:480px" loading="lazy"></iframe>';
+  $("cuadro-codigo").textContent = codigo;
+  $("cuadro-copiar").addEventListener("click", async () => { $("cuadro-estado").textContent = await copiarTexto(codigo) ? "Copiado." : "Selecciona el código y cópialo desde el menú."; });
+  pintarLluvia(); pintarReclamacion();
+}
+const fEje = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", timeZone: "UTC" });
+function pintarHistorial() {
+  const lista = vaciar($("historial")), fechas = [...E.porFecha.keys()].sort();
+  if (!fechas.length) return;
+  const ini = fechas[0], fin = fechas[fechas.length - 1], n = (f) => Math.round((aFecha(f) - aFecha(ini)) / 86400e3), total = n(fin) + 1;
+  const filas = [...E.porPueblo].map(([id, c]) => [id, [...new Set(c.map((x) => x.fecha))]]).sort((a, b) => b[1].length - a[1].length || cmp(nombre(a[0]), nombre(b[0])));
+  $("historial-bajada").textContent = `Cada raya es un día con corte programado, del ${fDiaMes.format(aFecha(ini))} al ${fLargoAnio.format(aFecha(fin)).replace(/^[^,]+, /, "")}. El número es el total de días de cada pueblo. No cuenta averías ni dice si el corte se cumplió.`;
+  for (const [id, dias] of filas) {
+    const dibujo = s("svg", { viewBox: `0 0 ${total} 10`, preserveAspectRatio: "none", "aria-hidden": "true" });
+    dibujo.append(...dias.map((f) => s("rect", { x: n(f), y: 0, width: 1, height: 10, fill: "var(--corte)" })));
+    lista.append(h("li", {}, h("span", {}, nombre(id)), dibujo, h("span", { class: "num" }, nf.format(dias.length), h("span", { class: "oculto-visual" }, " días"))));
+  }
+  lista.append(h("li", { "aria-hidden": "true" }, h("span", {}), h("span", { class: "eje-fechas" }, h("span", {}, fEje.format(aFecha(ini))), h("span", {}, fEje.format(aFecha(fin)))), h("span", {})));
 }
 
 /* ---------- Instalar en la pantalla de inicio ---------- */
@@ -1443,6 +1576,8 @@ function pintarIsla() {
       h("li", {}, `Salmuera, con una conversión típica del 45 %, no la medida en las plantas de Lanzarote: ${G.conversion_fuente} Por cada m³ de agua potable salen ${nh.format(Math.round((1 - G.conversion) / G.conversion * 100) / 100)} m³ de salmuera.`),
       h("li", {}, `Euros: ${G.precio_fuente} Es lo que paga de media quien recibe el agua, no lo que cuesta producirla aquí. El precio en Lanzarote depende de la tarifa y del uso.`))));
 
+  if (I.produccion_consumo && I.perdidas.contrato) caja.append(contador(I));
+
   // Gráfica 0: producción y facturación en m³
   const pc0 = I.produccion_consumo, g0 = h("div", { class: "lienzo-grafica" });
   const serieProd = pc0 ? pc0.serie.filter((f) => f.anio >= 1986 && f.produccion_m3) : [];
@@ -1735,6 +1870,22 @@ function pintarPrivacidad() {
 function pintarTodo() { pintarMetodo(); pintarPueblo(); pintarSeccionMapa(); pintarSemana(); pintarCuenta(); }
 
 /* ---------- Navegación y letra ---------- */
+// Contador: lo que pasa del objetivo del contrato (30 %). Años cerrados con dato real; el año en curso se estima al ritmo del último.
+function contador(I) {
+  const obj = I.perdidas.contrato.pct / 100, DESDE = 2019; // el plazo de cinco años del contrato de 2013 acabó en 2018
+  const anios = I.produccion_consumo.serie.filter((f) => f.anio >= DESDE && f.produccion_m3 && f.consumo_total_m3), ult = anios[anios.length - 1];
+  const exceso = (f) => Math.max(0, f.produccion_m3 * (1 - obj) - f.consumo_total_m3), cerrado = anios.reduce((t, f) => t + exceso(f), 0);
+  const porMs = exceso(ult) / (365 * 86400e3), inicio = Date.UTC(ult.anio + 1, 0, 1), esteAnio = Number(E.hoy.slice(0, 4));
+  const cifra = h("p", { class: "gran-cifra contador num", role: "img" }), anual = h("strong", { class: "num" });
+  const litrosAnio = () => 1000 * porMs * (Date.now() - Date.UTC(esteAnio, 0, 1));
+  const poner = () => { cifra.textContent = nf.format(litrosAnio()) + " litros"; anual.textContent = `${millones(cerrado + porMs * (Date.now() - inicio))} millones de m³`; };
+  poner(); cifra.setAttribute("aria-label", `Unos ${nf.format(litrosAnio() / 1e6)} millones de litros`);
+  if (!pocoMovimiento()) setInterval(() => { if (!document.hidden) poner(); }, 200);
+  return h("section", { class: "grafica", "aria-labelledby": "g-contador" },
+    h("h3", { id: "g-contador" }, `Agua sin facturar por encima del ${I.perdidas.contrato.pct}\u00a0% en ${esteAnio}`), cifra,
+    h("p", { class: "bajada" }, `Ninguna red aprovecha el 100\u00a0% del agua, así que no contamos toda. Contamos solo lo que pasa del ${I.perdidas.contrato.pct}\u00a0%, el máximo que fijaba el contrato de 2013 para después de cinco años. Desde ${DESDE} van `, anual, "."),
+    h("p", { class: "mudo pequeno" }, `Hasta ${ult.anio} son datos oficiales. Desde entonces es una estimación: suponemos que todo sigue al ritmo de ${ult.anio}, ${nf.format(porMs * 1e6)} litros por segundo. No todo son fugas: también hay contadores que miden de menos, fraudes y usos sin contador.`));
+}
 function controles() {
   $("dia-antes").addEventListener("click", () => moverDia(-1));
   $("dia-despues").addEventListener("click", () => moverDia(1));
@@ -1782,7 +1933,7 @@ async function arrancar() {
     return;
   }
   // Primero lo importante: tu pueblo, la semana y el mes no esperan al mapa ni al servidor de avisos.
-  pintarCabecera(); pintarSelector(); pintarContacto(); pintarPrivacidad(); pintarApp(); controles(); pintarTodo();
+  pintarCabecera(); pintarSelector(); pintarContacto(); pintarPrivacidad(); pintarApp(); controles(); controlesNuevos(); pintarHistorial(); pintarTodo();
   const firma = () => JSON.stringify(E.avisos && [E.avisos.ahora, E.avisos.dias, E.avisos.umbral]);
   const refrescar = async () => { const antes = firma(); await cargarAvisos(false); if (firma() !== antes) pintarTodo(); };
   const avisos = cargarAvisos(false);
