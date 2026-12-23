@@ -1,6 +1,6 @@
 {
  "fuente": "https://aguasdelanzaroteylagraciosa.com/suspensiones-programadas-del-suministro/",
- "leido": "2026-12-23T07:16:40Z",
+ "leido": "2026-12-23T15:00:12Z",
  "completo": true,
  "origen": "web",
  "nota": "",
@@ -4925,6 +4925,769 @@
    "inicio": "00:00",
    "fin": "23:59",
    "localidad": "guatiza"
+  },
+  {
+   "fecha": "2027-01-01",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-01",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "munique"
+  },
+  {
+   "fecha": "2027-01-01",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "soo"
+  },
+  {
+   "fecha": "2027-01-01",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tiagua"
+  },
+  {
+   "fecha": "2027-01-01",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-01",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-02",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "maguez"
+  },
+  {
+   "fecha": "2027-01-02",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "uga"
+  },
+  {
+   "fecha": "2027-01-02",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "yaiza"
+  },
+  {
+   "fecha": "2027-01-04",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "conil"
+  },
+  {
+   "fecha": "2027-01-04",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "la-asomada"
+  },
+  {
+   "fecha": "2027-01-04",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "masdache"
+  },
+  {
+   "fecha": "2027-01-04",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tias-pueblo"
+  },
+  {
+   "fecha": "2027-01-05",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-islote-tomaren"
+  },
+  {
+   "fecha": "2027-01-05",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-05",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-06",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-06",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "nazaret"
+  },
+  {
+   "fecha": "2027-01-06",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tahiche"
+  },
+  {
+   "fecha": "2027-01-06",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "villa-de-teguise"
+  },
+  {
+   "fecha": "2027-01-06",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "macher"
+  },
+  {
+   "fecha": "2027-01-07",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "arrieta"
+  },
+  {
+   "fecha": "2027-01-07",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "punta-mujeres"
+  },
+  {
+   "fecha": "2027-01-07",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guatiza"
+  },
+  {
+   "fecha": "2027-01-07",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "los-valles"
+  },
+  {
+   "fecha": "2027-01-08",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-08",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "munique"
+  },
+  {
+   "fecha": "2027-01-08",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "soo"
+  },
+  {
+   "fecha": "2027-01-08",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tiagua"
+  },
+  {
+   "fecha": "2027-01-08",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-08",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-09",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "maguez"
+  },
+  {
+   "fecha": "2027-01-09",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "uga"
+  },
+  {
+   "fecha": "2027-01-09",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "yaiza"
+  },
+  {
+   "fecha": "2027-01-11",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "conil"
+  },
+  {
+   "fecha": "2027-01-11",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "la-asomada"
+  },
+  {
+   "fecha": "2027-01-11",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "masdache"
+  },
+  {
+   "fecha": "2027-01-11",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tias-pueblo"
+  },
+  {
+   "fecha": "2027-01-12",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-islote-tomaren"
+  },
+  {
+   "fecha": "2027-01-12",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guime"
+  },
+  {
+   "fecha": "2027-01-12",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "san-bartolome"
+  },
+  {
+   "fecha": "2027-01-12",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tao"
+  },
+  {
+   "fecha": "2027-01-12",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-12",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-13",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-13",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "nazaret"
+  },
+  {
+   "fecha": "2027-01-13",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tahiche"
+  },
+  {
+   "fecha": "2027-01-13",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "villa-de-teguise"
+  },
+  {
+   "fecha": "2027-01-13",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "macher"
+  },
+  {
+   "fecha": "2027-01-14",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "arrieta"
+  },
+  {
+   "fecha": "2027-01-14",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "punta-mujeres"
+  },
+  {
+   "fecha": "2027-01-14",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guatiza"
+  },
+  {
+   "fecha": "2027-01-14",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "los-valles"
+  },
+  {
+   "fecha": "2027-01-15",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-15",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "munique"
+  },
+  {
+   "fecha": "2027-01-15",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "soo"
+  },
+  {
+   "fecha": "2027-01-15",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tiagua"
+  },
+  {
+   "fecha": "2027-01-15",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-15",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-16",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "maguez"
+  },
+  {
+   "fecha": "2027-01-16",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "uga"
+  },
+  {
+   "fecha": "2027-01-16",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "yaiza"
+  },
+  {
+   "fecha": "2027-01-18",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "conil"
+  },
+  {
+   "fecha": "2027-01-18",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "la-asomada"
+  },
+  {
+   "fecha": "2027-01-18",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "masdache"
+  },
+  {
+   "fecha": "2027-01-18",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tias-pueblo"
+  },
+  {
+   "fecha": "2027-01-19",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-islote-tomaren"
+  },
+  {
+   "fecha": "2027-01-19",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guime"
+  },
+  {
+   "fecha": "2027-01-19",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "san-bartolome"
+  },
+  {
+   "fecha": "2027-01-19",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tao"
+  },
+  {
+   "fecha": "2027-01-19",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-19",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-20",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-20",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "nazaret"
+  },
+  {
+   "fecha": "2027-01-20",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tahiche"
+  },
+  {
+   "fecha": "2027-01-20",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "villa-de-teguise"
+  },
+  {
+   "fecha": "2027-01-20",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "macher"
+  },
+  {
+   "fecha": "2027-01-21",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "arrieta"
+  },
+  {
+   "fecha": "2027-01-21",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "punta-mujeres"
+  },
+  {
+   "fecha": "2027-01-21",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guatiza"
+  },
+  {
+   "fecha": "2027-01-21",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "los-valles"
+  },
+  {
+   "fecha": "2027-01-22",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-22",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "munique"
+  },
+  {
+   "fecha": "2027-01-22",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "soo"
+  },
+  {
+   "fecha": "2027-01-22",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tiagua"
+  },
+  {
+   "fecha": "2027-01-22",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-22",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-23",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "maguez"
+  },
+  {
+   "fecha": "2027-01-23",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "uga"
+  },
+  {
+   "fecha": "2027-01-23",
+   "municipio": "Yaiza",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "yaiza"
+  },
+  {
+   "fecha": "2027-01-25",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "conil"
+  },
+  {
+   "fecha": "2027-01-25",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "la-asomada"
+  },
+  {
+   "fecha": "2027-01-25",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "masdache"
+  },
+  {
+   "fecha": "2027-01-25",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tias-pueblo"
+  },
+  {
+   "fecha": "2027-01-26",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-islote-tomaren"
+  },
+  {
+   "fecha": "2027-01-26",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guime"
+  },
+  {
+   "fecha": "2027-01-26",
+   "municipio": "San Bartolomé",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "san-bartolome"
+  },
+  {
+   "fecha": "2027-01-26",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tao"
+  },
+  {
+   "fecha": "2027-01-26",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "el-cuchillo"
+  },
+  {
+   "fecha": "2027-01-26",
+   "municipio": "Tinajo",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tinajo-casco"
+  },
+  {
+   "fecha": "2027-01-27",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "haria"
+  },
+  {
+   "fecha": "2027-01-27",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "nazaret"
+  },
+  {
+   "fecha": "2027-01-27",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "tahiche"
+  },
+  {
+   "fecha": "2027-01-27",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "villa-de-teguise"
+  },
+  {
+   "fecha": "2027-01-27",
+   "municipio": "Tías",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "macher"
+  },
+  {
+   "fecha": "2027-01-28",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "arrieta"
+  },
+  {
+   "fecha": "2027-01-28",
+   "municipio": "Haría",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "punta-mujeres"
+  },
+  {
+   "fecha": "2027-01-28",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "guatiza"
+  },
+  {
+   "fecha": "2027-01-28",
+   "municipio": "Teguise",
+   "inicio": "00:00",
+   "fin": "23:59",
+   "localidad": "los-valles"
   }
  ]
 }
